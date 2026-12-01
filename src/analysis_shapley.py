@@ -26,7 +26,6 @@ F_CROPS = {
 
 G_CROPS = {
     "40124": "Soja (em grão)",
-    "40122": "Milho (em grão)",
 }
 
 # Excluded direct food crops with complete PAM series since 2000
@@ -186,13 +185,13 @@ def main() -> None:
 
             # Shapley decompositions for both windows
             for y0, y1 in [(2000, 2024), (2017, 2024)]:
-                # Main denominator: G = Soja + Milho
+                # Main denominator: G = Soja
                 res_g = shapley_decomp(agg.loc[y0, "F"], agg.loc[y0, "G"], agg.loc[y1, "F"], agg.loc[y1, "G"])
                 shapley_rows.append(
                     {
                         "especificacao": f"{sample_name}_G",
                         "amostra": sample_name,
-                        "denominador": "F + G (Soja + Milho)",
+                        "denominador": "F + G (Soja)",
                         "grupo": g_label,
                         "n_municipios": n_muns,
                         "janela": f"{y0}-{y1}",
@@ -237,7 +236,7 @@ def main() -> None:
     crop_rows = []
     for cat_label, crop_dict in [
         ("Grupo F (9 alimentares)", F_CROPS),
-        ("Grupo G (soja e milho)", G_CROPS),
+        ("Grupo G (soja)", G_CROPS),
         ("Alimentares excluídas (série 2000-2024)", EXCLUDED_FOOD_SERIES_2000),
         ("Açaí (série incompleta desde 2000)", {ACAI_ID: "Açaí"}),
     ]:

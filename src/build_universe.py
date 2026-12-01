@@ -259,9 +259,10 @@ def main() -> None:
     years = list(range(2000, 2025))
     grid = pd.MultiIndex.from_product([amz["cd_mun"].tolist(), years], names=["cd_mun", "year"]).to_frame(index=False)
 
-    # For each (cd_mun, year), check if ALL 12 categories (Total + 11 crops) are missing (or absent from API)
-    obs_any = pam.groupby(["cd_mun", "year"])["is_missing"].apply(lambda s: (~s).any()).reset_index(name="has_any_obs")
-    obs_total = pam[pam["crop_id"] == "0"].groupby(["cd_mun", "year"])["is_missing"].apply(lambda s: (~s).any()).reset_index(name="has_total_obs")
+    # For each (cd_mun, year), check if ALL 11 categories (Total + 9 food crops + Soja) are missing
+    pam_core = pam[pam["crop_id"] != "40122"]
+    obs_any = pam_core.groupby(["cd_mun", "year"])["is_missing"].apply(lambda s: (~s).any()).reset_index(name="has_any_obs")
+    obs_total = pam_core[pam_core["crop_id"] == "0"].groupby(["cd_mun", "year"])["is_missing"].apply(lambda s: (~s).any()).reset_index(name="has_total_obs")
 
     grid = grid.merge(obs_any, on=["cd_mun", "year"], how="left")
     grid = grid.merge(obs_total, on=["cd_mun", "year"], how="left")
@@ -270,7 +271,7 @@ def main() -> None:
 
     n_unavail = (~grid["has_any_obs"]).sum()
     n_unavail_total = (~grid["has_total_obs"]).sum()
-    print(f"Mun-years unavailable (all 12): {n_unavail} / {len(grid)} (paper: 128 / 19,300)")
+    print(f"Mun-years unavailable (all 11): {n_unavail} / {len(grid)} (paper: 128 / 19,300)")
     print(f"Mun-years unavailable (Total):  {n_unavail_total} / {len(grid)}")
 
     # Check municipality-level completeness

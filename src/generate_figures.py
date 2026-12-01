@@ -50,7 +50,7 @@ def plot_fig1_shapley() -> None:
         cg_err = np.vstack([cg - wdf["CG_min_pp"].values, wdf["CG_max_pp"].values - cg])
 
         b1 = ax.bar(x - width, cf, width, label=r"$C_F$ (alimentos)", color="#2b8cbe", edgecolor="black", linewidth=0.6)
-        b2 = ax.bar(x, cg, width, label=r"$C_G$ (soja + milho)", color="#e34a33", edgecolor="black", linewidth=0.6)
+        b2 = ax.bar(x, cg, width, label=r"$C_G$ (soja)", color="#e34a33", edgecolor="black", linewidth=0.6)
         b3 = ax.bar(x + width, ds, width, label=r"$\Delta s$ (total)", color="#636363", edgecolor="black", linewidth=0.6)
 
         ax.errorbar(x - width, cf, yerr=cf_err, fmt="none", ecolor="black", elinewidth=1.2, capsize=4)
