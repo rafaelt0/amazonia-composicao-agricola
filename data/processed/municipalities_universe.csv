@@ -1,0 +1,773 @@
+cd_mun,uf,nm_mun,is_metro,rm_name,n_years_obs,in_sample_746,in_sample_754
+1100015,RO,Alta Floresta D'Oeste,False,,25,True,True
+1100023,RO,Ariquemes,False,,25,True,True
+1100031,RO,Cabixi,False,,25,True,True
+1100049,RO,Cacoal,False,,25,True,True
+1100056,RO,Cerejeiras,False,,25,True,True
+1100064,RO,Colorado do Oeste,False,,25,True,True
+1100072,RO,Corumbiara,False,,25,True,True
+1100080,RO,Costa Marques,False,,25,True,True
+1100098,RO,Espigão D'Oeste,False,,25,True,True
+1100106,RO,Guajará-Mirim,False,,25,True,True
+1100114,RO,Jaru,False,,25,True,True
+1100122,RO,Ji-Paraná,False,,25,True,True
+1100130,RO,Machadinho D'Oeste,False,,25,True,True
+1100148,RO,Nova Brasilândia D'Oeste,False,,25,True,True
+1100155,RO,Ouro Preto do Oeste,False,,25,True,True
+1100189,RO,Pimenta Bueno,False,,25,True,True
+1100205,RO,Porto Velho,True,RM de Porto Velho,25,True,True
+1100254,RO,Presidente Médici,False,,25,True,True
+1100262,RO,Rio Crespo,False,,25,True,True
+1100288,RO,Rolim de Moura,False,,25,True,True
+1100296,RO,Santa Luzia D'Oeste,False,,25,True,True
+1100304,RO,Vilhena,False,,25,True,True
+1100320,RO,São Miguel do Guaporé,False,,25,True,True
+1100338,RO,Nova Mamoré,False,,25,True,True
+1100346,RO,Alvorada D'Oeste,False,,25,True,True
+1100379,RO,Alto Alegre dos Parecis,False,,25,True,True
+1100403,RO,Alto Paraíso,False,,25,True,True
+1100452,RO,Buritis,False,,25,True,True
+1100502,RO,Novo Horizonte do Oeste,False,,25,True,True
+1100601,RO,Cacaulândia,False,,25,True,True
+1100700,RO,Campo Novo de Rondônia,False,,25,True,True
+1100809,RO,Candeias do Jamari,True,RM de Porto Velho,25,True,True
+1100908,RO,Castanheiras,False,,25,True,True
+1100924,RO,Chupinguaia,False,,25,True,True
+1100940,RO,Cujubim,False,,25,True,True
+1101005,RO,Governador Jorge Teixeira,False,,25,True,True
+1101104,RO,Itapuã do Oeste,False,,25,True,True
+1101203,RO,Ministro Andreazza,False,,25,True,True
+1101302,RO,Mirante da Serra,False,,25,True,True
+1101401,RO,Monte Negro,False,,25,True,True
+1101435,RO,Nova União,False,,25,True,True
+1101450,RO,Parecis,False,,25,True,True
+1101468,RO,Pimenteiras do Oeste,False,,25,True,True
+1101476,RO,Primavera de Rondônia,False,,25,True,True
+1101484,RO,São Felipe D'Oeste,False,,25,True,True
+1101492,RO,São Francisco do Guaporé,False,,25,True,True
+1101500,RO,Seringueiras,False,,25,True,True
+1101559,RO,Teixeirópolis,False,,25,True,True
+1101609,RO,Theobroma,False,,25,True,True
+1101708,RO,Urupá,False,,25,True,True
+1101757,RO,Vale do Anari,False,,25,True,True
+1101807,RO,Vale do Paraíso,False,,25,True,True
+1200013,AC,Acrelândia,True,Região Imediata de Rio Branco,25,True,True
+1200054,AC,Assis Brasil,False,,25,True,True
+1200104,AC,Brasiléia,False,,25,True,True
+1200138,AC,Bujari,True,Região Imediata de Rio Branco,25,True,True
+1200179,AC,Capixaba,True,Região Imediata de Rio Branco,25,True,True
+1200203,AC,Cruzeiro do Sul,False,,25,True,True
+1200252,AC,Epitaciolândia,False,,25,True,True
+1200302,AC,Feijó,False,,25,True,True
+1200328,AC,Jordão,False,,25,True,True
+1200336,AC,Mâncio Lima,False,,25,True,True
+1200344,AC,Manoel Urbano,False,,25,True,True
+1200351,AC,Marechal Thaumaturgo,False,,25,True,True
+1200385,AC,Plácido de Castro,True,Região Imediata de Rio Branco,25,True,True
+1200393,AC,Porto Walter,False,,25,True,True
+1200401,AC,Rio Branco,True,Região Imediata de Rio Branco,25,True,True
+1200427,AC,Rodrigues Alves,False,,25,True,True
+1200435,AC,Santa Rosa do Purus,False,,25,True,True
+1200450,AC,Senador Guiomard,True,Região Imediata de Rio Branco,25,True,True
+1200500,AC,Sena Madureira,False,,25,True,True
+1200609,AC,Tarauacá,False,,25,True,True
+1200708,AC,Xapuri,False,,25,True,True
+1200807,AC,Porto Acre,True,Região Imediata de Rio Branco,25,True,True
+1300029,AM,Alvarães,False,,25,True,True
+1300060,AM,Amaturá,False,,25,True,True
+1300086,AM,Anamã,False,,25,True,True
+1300102,AM,Anori,False,,25,True,True
+1300144,AM,Apuí,False,,25,True,True
+1300201,AM,Atalaia do Norte,False,,25,True,True
+1300300,AM,Autazes,True,RM de Manaus,25,True,True
+1300409,AM,Barcelos,False,,25,True,True
+1300508,AM,Barreirinha,False,,25,True,True
+1300607,AM,Benjamin Constant,False,,25,True,True
+1300631,AM,Beruri,False,,25,True,True
+1300680,AM,Boa Vista do Ramos,False,,25,True,True
+1300706,AM,Boca do Acre,False,,25,True,True
+1300805,AM,Borba,False,,25,True,True
+1300839,AM,Caapiranga,False,,25,True,True
+1300904,AM,Canutama,False,,25,True,True
+1301001,AM,Carauari,False,,25,True,True
+1301100,AM,Careiro,True,RM de Manaus,25,True,True
+1301159,AM,Careiro da Várzea,True,RM de Manaus,25,True,True
+1301209,AM,Coari,False,,25,True,True
+1301308,AM,Codajás,False,,25,True,True
+1301407,AM,Eirunepé,False,,25,True,True
+1301506,AM,Envira,False,,25,True,True
+1301605,AM,Fonte Boa,False,,25,True,True
+1301654,AM,Guajará,False,,25,True,True
+1301704,AM,Humaitá,False,,25,True,True
+1301803,AM,Ipixuna,False,,25,True,True
+1301852,AM,Iranduba,True,RM de Manaus,25,True,True
+1301902,AM,Itacoatiara,True,RM de Manaus,25,True,True
+1301951,AM,Itamarati,False,,25,True,True
+1302009,AM,Itapiranga,True,RM de Manaus,25,True,True
+1302108,AM,Japurá,False,,25,True,True
+1302207,AM,Juruá,False,,25,True,True
+1302306,AM,Jutaí,False,,25,True,True
+1302405,AM,Lábrea,False,,25,True,True
+1302504,AM,Manacapuru,True,RM de Manaus,25,True,True
+1302553,AM,Manaquiri,True,RM de Manaus,25,True,True
+1302603,AM,Manaus,True,RM de Manaus,25,True,True
+1302702,AM,Manicoré,False,,25,True,True
+1302801,AM,Maraã,False,,25,True,True
+1302900,AM,Maués,False,,25,True,True
+1303007,AM,Nhamundá,False,,25,True,True
+1303106,AM,Nova Olinda do Norte,False,,25,True,True
+1303205,AM,Novo Airão,True,RM de Manaus,25,True,True
+1303304,AM,Novo Aripuanã,False,,25,True,True
+1303403,AM,Parintins,False,,25,True,True
+1303502,AM,Pauini,False,,25,True,True
+1303536,AM,Presidente Figueiredo,True,RM de Manaus,25,True,True
+1303569,AM,Rio Preto da Eva,True,RM de Manaus,25,True,True
+1303601,AM,Santa Isabel do Rio Negro,False,,25,True,True
+1303700,AM,Santo Antônio do Içá,False,,24,False,True
+1303809,AM,São Gabriel da Cachoeira,False,,25,True,True
+1303908,AM,São Paulo de Olivença,False,,25,True,True
+1303957,AM,São Sebastião do Uatumã,False,,25,True,True
+1304005,AM,Silves,True,RM de Manaus,25,True,True
+1304062,AM,Tabatinga,False,,25,True,True
+1304104,AM,Tapauá,False,,25,True,True
+1304203,AM,Tefé,False,,25,True,True
+1304237,AM,Tonantins,False,,25,True,True
+1304260,AM,Uarini,False,,25,True,True
+1304302,AM,Urucará,False,,25,True,True
+1304401,AM,Urucurituba,False,,25,True,True
+1400027,RR,Amajari,False,,25,True,True
+1400050,RR,Alto Alegre,True,RM da Capital,25,True,True
+1400100,RR,Boa Vista,True,RM da Capital,25,True,True
+1400159,RR,Bonfim,True,RM da Capital,25,True,True
+1400175,RR,Cantá,True,RM da Capital,25,True,True
+1400209,RR,Caracaraí,True,RM da Central,25,True,True
+1400233,RR,Caroebe,True,RM do Sul do Estado,25,True,True
+1400282,RR,Iracema,True,RM da Central,25,True,True
+1400308,RR,Mucajaí,True,RM da Capital,25,True,True
+1400407,RR,Normandia,False,,25,True,True
+1400456,RR,Pacaraima,False,,25,True,True
+1400472,RR,Rorainópolis,True,RM do Sul do Estado,25,True,True
+1400506,RR,São João da Baliza,True,RM do Sul do Estado,25,True,True
+1400605,RR,São Luiz,True,RM do Sul do Estado,25,True,True
+1400704,RR,Uiramutã,False,,25,True,True
+1500107,PA,Abaetetuba,False,,25,True,True
+1500131,PA,Abel Figueiredo,False,,25,True,True
+1500206,PA,Acará,False,,25,True,True
+1500305,PA,Afuá,False,,17,False,True
+1500347,PA,Água Azul do Norte,False,,25,True,True
+1500404,PA,Alenquer,False,,25,True,True
+1500503,PA,Almeirim,False,,25,True,True
+1500602,PA,Altamira,False,,25,True,True
+1500701,PA,Anajás,False,,25,True,True
+1500800,PA,Ananindeua,True,RM de Belém,19,False,True
+1500859,PA,Anapu,False,,25,True,True
+1500909,PA,Augusto Corrêa,False,,25,True,True
+1500958,PA,Aurora do Pará,False,,25,True,True
+1501006,PA,Aveiro,False,,25,True,True
+1501105,PA,Bagre,False,,25,True,True
+1501204,PA,Baião,False,,25,True,True
+1501253,PA,Bannach,False,,25,True,True
+1501303,PA,Barcarena,True,RM de Belém,25,True,True
+1501402,PA,Belém,True,RM de Belém,16,False,True
+1501451,PA,Belterra,True,RM de Santarém,25,True,True
+1501501,PA,Benevides,True,RM de Belém,13,False,True
+1501576,PA,Bom Jesus do Tocantins,False,,25,True,True
+1501600,PA,Bonito,False,,25,True,True
+1501709,PA,Bragança,False,,25,True,True
+1501725,PA,Brasil Novo,False,,25,True,True
+1501758,PA,Brejo Grande do Araguaia,False,,25,True,True
+1501782,PA,Breu Branco,False,,25,True,True
+1501808,PA,Breves,False,,25,True,True
+1501907,PA,Bujaru,False,,25,True,True
+1501956,PA,Cachoeira do Piriá,False,,25,True,True
+1502004,PA,Cachoeira do Arari,False,,25,True,True
+1502103,PA,Cametá,False,,25,True,True
+1502152,PA,Canaã dos Carajás,False,,25,True,True
+1502202,PA,Capanema,False,,25,True,True
+1502301,PA,Capitão Poço,False,,25,True,True
+1502400,PA,Castanhal,True,RM de Belém,25,True,True
+1502509,PA,Chaves,False,,17,False,True
+1502608,PA,Colares,False,,25,True,True
+1502707,PA,Conceição do Araguaia,False,,25,True,True
+1502756,PA,Concórdia do Pará,False,,25,True,True
+1502764,PA,Cumaru do Norte,False,,25,True,True
+1502772,PA,Curionópolis,False,,25,True,True
+1502806,PA,Curralinho,False,,25,True,True
+1502855,PA,Curuá,False,,25,True,True
+1502905,PA,Curuçá,False,,25,True,True
+1502939,PA,Dom Eliseu,False,,25,True,True
+1502954,PA,Eldorado do Carajás,False,,25,True,True
+1503002,PA,Faro,False,,25,True,True
+1503044,PA,Floresta do Araguaia,False,,25,True,True
+1503077,PA,Garrafão do Norte,False,,25,True,True
+1503093,PA,Goianésia do Pará,False,,25,True,True
+1503101,PA,Gurupá,False,,25,True,True
+1503200,PA,Igarapé-Açu,False,,25,True,True
+1503309,PA,Igarapé-Miri,False,,25,True,True
+1503408,PA,Inhangapi,False,,25,True,True
+1503457,PA,Ipixuna do Pará,False,,25,True,True
+1503507,PA,Irituia,False,,25,True,True
+1503606,PA,Itaituba,False,,25,True,True
+1503705,PA,Itupiranga,False,,25,True,True
+1503754,PA,Jacareacanga,False,,25,True,True
+1503804,PA,Jacundá,False,,25,True,True
+1503903,PA,Juruti,False,,25,True,True
+1504000,PA,Limoeiro do Ajuru,False,,25,True,True
+1504059,PA,Mãe do Rio,False,,25,True,True
+1504109,PA,Magalhães Barata,False,,25,True,True
+1504208,PA,Marabá,False,,25,True,True
+1504307,PA,Maracanã,False,,25,True,True
+1504406,PA,Marapanim,False,,25,True,True
+1504422,PA,Marituba,True,RM de Belém,4,False,False
+1504455,PA,Medicilândia,False,,25,True,True
+1504505,PA,Melgaço,False,,25,True,True
+1504604,PA,Mocajuba,False,,25,True,True
+1504703,PA,Moju,False,,25,True,True
+1504752,PA,Mojuí dos Campos,True,RM de Santarém,12,False,False
+1504802,PA,Monte Alegre,False,,25,True,True
+1504901,PA,Muaná,False,,25,True,True
+1504950,PA,Nova Esperança do Piriá,False,,25,True,True
+1504976,PA,Nova Ipixuna,False,,25,True,True
+1505007,PA,Nova Timboteua,False,,25,True,True
+1505031,PA,Novo Progresso,False,,25,True,True
+1505064,PA,Novo Repartimento,False,,25,True,True
+1505106,PA,Óbidos,False,,25,True,True
+1505205,PA,Oeiras do Pará,False,,25,True,True
+1505304,PA,Oriximiná,False,,25,True,True
+1505403,PA,Ourém,False,,25,True,True
+1505437,PA,Ourilândia do Norte,False,,25,True,True
+1505486,PA,Pacajá,False,,25,True,True
+1505494,PA,Palestina do Pará,False,,25,True,True
+1505502,PA,Paragominas,False,,25,True,True
+1505536,PA,Parauapebas,False,,25,True,True
+1505551,PA,Pau D'Arco,False,,25,True,True
+1505601,PA,Peixe-Boi,False,,25,True,True
+1505635,PA,Piçarra,False,,25,True,True
+1505650,PA,Placas,False,,25,True,True
+1505700,PA,Ponta de Pedras,False,,25,True,True
+1505809,PA,Portel,False,,25,True,True
+1505908,PA,Porto de Moz,False,,25,True,True
+1506005,PA,Prainha,False,,25,True,True
+1506104,PA,Primavera,False,,25,True,True
+1506112,PA,Quatipuru,False,,25,True,True
+1506138,PA,Redenção,False,,25,True,True
+1506161,PA,Rio Maria,False,,25,True,True
+1506187,PA,Rondon do Pará,False,,25,True,True
+1506195,PA,Rurópolis,False,,25,True,True
+1506203,PA,Salinópolis,False,,25,True,True
+1506302,PA,Salvaterra,False,,25,True,True
+1506351,PA,Santa Bárbara do Pará,True,RM de Belém,25,True,True
+1506401,PA,Santa Cruz do Arari,False,,0,False,False
+1506500,PA,Santa Izabel do Pará,True,RM de Belém,25,True,True
+1506559,PA,Santa Luzia do Pará,False,,25,True,True
+1506583,PA,Santa Maria das Barreiras,False,,25,True,True
+1506609,PA,Santa Maria do Pará,False,,25,True,True
+1506708,PA,Santana do Araguaia,False,,25,True,True
+1506807,PA,Santarém,True,RM de Santarém,25,True,True
+1506906,PA,Santarém Novo,False,,25,True,True
+1507003,PA,Santo Antônio do Tauá,False,,25,True,True
+1507102,PA,São Caetano de Odivelas,False,,25,True,True
+1507151,PA,São Domingos do Araguaia,False,,25,True,True
+1507201,PA,São Domingos do Capim,False,,25,True,True
+1507300,PA,São Félix do Xingu,False,,25,True,True
+1507409,PA,São Francisco do Pará,False,,25,True,True
+1507458,PA,São Geraldo do Araguaia,False,,25,True,True
+1507466,PA,São João da Ponta,False,,25,True,True
+1507474,PA,São João de Pirabas,False,,25,True,True
+1507508,PA,São João do Araguaia,False,,25,True,True
+1507607,PA,São Miguel do Guamá,False,,25,True,True
+1507706,PA,São Sebastião da Boa Vista,False,,25,True,True
+1507755,PA,Sapucaia,False,,25,True,True
+1507805,PA,Senador José Porfírio,False,,25,True,True
+1507904,PA,Soure,False,,25,True,True
+1507953,PA,Tailândia,False,,25,True,True
+1507961,PA,Terra Alta,False,,25,True,True
+1507979,PA,Terra Santa,False,,25,True,True
+1508001,PA,Tomé-Açu,False,,25,True,True
+1508035,PA,Tracuateua,False,,25,True,True
+1508050,PA,Trairão,False,,25,True,True
+1508084,PA,Tucumã,False,,25,True,True
+1508100,PA,Tucuruí,False,,25,True,True
+1508126,PA,Ulianópolis,False,,25,True,True
+1508159,PA,Uruará,False,,25,True,True
+1508209,PA,Vigia,False,,25,True,True
+1508308,PA,Viseu,False,,25,True,True
+1508357,PA,Vitória do Xingu,False,,25,True,True
+1508407,PA,Xinguara,False,,25,True,True
+1600055,AP,Serra do Navio,False,,25,True,True
+1600105,AP,Amapá,False,,25,True,True
+1600154,AP,Pedra Branca do Amapari,False,,25,True,True
+1600204,AP,Calçoene,False,,25,True,True
+1600212,AP,Cutias,False,,25,True,True
+1600238,AP,Ferreira Gomes,False,,25,True,True
+1600253,AP,Itaubal,False,,25,True,True
+1600279,AP,Laranjal do Jari,False,,25,True,True
+1600303,AP,Macapá,True,RM de Macapá,25,True,True
+1600402,AP,Mazagão,True,RM de Macapá,25,True,True
+1600501,AP,Oiapoque,False,,25,True,True
+1600535,AP,Porto Grande,False,,25,True,True
+1600550,AP,Pracuúba,False,,25,True,True
+1600600,AP,Santana,True,RM de Macapá,25,True,True
+1600709,AP,Tartarugalzinho,False,,25,True,True
+1600808,AP,Vitória do Jari,False,,25,True,True
+1700251,TO,Abreulândia,False,,25,True,True
+1700301,TO,Aguiarnópolis,False,,25,True,True
+1700350,TO,Aliança do Tocantins,True,RM de Gurupi,25,True,True
+1700400,TO,Almas,False,,25,True,True
+1700707,TO,Alvorada,True,RM de Gurupi,25,True,True
+1701002,TO,Ananás,False,,25,True,True
+1701051,TO,Angico,False,,25,True,True
+1701101,TO,Aparecida do Rio Negro,True,RM de Palmas,25,True,True
+1701309,TO,Aragominas,False,,25,True,True
+1701903,TO,Araguacema,False,,25,True,True
+1702000,TO,Araguaçu,True,RM de Gurupi,25,True,True
+1702109,TO,Araguaína,False,,25,True,True
+1702158,TO,Araguanã,False,,25,True,True
+1702208,TO,Araguatins,False,,25,True,True
+1702307,TO,Arapoema,False,,25,True,True
+1702406,TO,Arraias,False,,25,True,True
+1702554,TO,Augustinópolis,False,,25,True,True
+1702703,TO,Aurora do Tocantins,False,,25,True,True
+1702901,TO,Axixá do Tocantins,False,,25,True,True
+1703008,TO,Babaçulândia,False,,25,True,True
+1703057,TO,Bandeirantes do Tocantins,False,,25,True,True
+1703073,TO,Barra do Ouro,False,,25,True,True
+1703107,TO,Barrolândia,True,RM de Palmas,25,True,True
+1703206,TO,Bernardo Sayão,False,,25,True,True
+1703305,TO,Bom Jesus do Tocantins,False,,25,True,True
+1703602,TO,Brasilândia do Tocantins,False,,25,True,True
+1703701,TO,Brejinho de Nazaré,True,RM de Palmas,25,True,True
+1703800,TO,Buriti do Tocantins,False,,25,True,True
+1703826,TO,Cachoeirinha,False,,25,True,True
+1703842,TO,Campos Lindos,False,,25,True,True
+1703867,TO,Cariri do Tocantins,True,RM de Gurupi,25,True,True
+1703883,TO,Carmolândia,False,,25,True,True
+1703891,TO,Carrasco Bonito,False,,25,True,True
+1703909,TO,Caseara,False,,25,True,True
+1704105,TO,Centenário,False,,25,True,True
+1704600,TO,Chapada de Areia,False,,25,True,True
+1705102,TO,Chapada da Natividade,False,,25,True,True
+1705508,TO,Colinas do Tocantins,False,,25,True,True
+1705557,TO,Combinado,False,,25,True,True
+1705607,TO,Conceição do Tocantins,False,,25,True,True
+1706001,TO,Couto Magalhães,False,,25,True,True
+1706100,TO,Cristalândia,False,,25,True,True
+1706258,TO,Crixás do Tocantins,True,RM de Gurupi,25,True,True
+1706506,TO,Darcinópolis,False,,25,True,True
+1707009,TO,Dianópolis,False,,25,True,True
+1707108,TO,Divinópolis do Tocantins,False,,25,True,True
+1707207,TO,Dois Irmãos do Tocantins,False,,25,True,True
+1707306,TO,Dueré,True,RM de Gurupi,25,True,True
+1707405,TO,Esperantina,False,,25,True,True
+1707553,TO,Fátima,True,RM de Palmas,25,True,True
+1707652,TO,Figueirópolis,True,RM de Gurupi,25,True,True
+1707702,TO,Filadélfia,False,,25,True,True
+1708205,TO,Formoso do Araguaia,True,RM de Gurupi,25,True,True
+1708254,TO,Tabocão,False,,25,True,True
+1708304,TO,Goianorte,False,,25,True,True
+1709005,TO,Goiatins,False,,25,True,True
+1709302,TO,Guaraí,False,,25,True,True
+1709500,TO,Gurupi,True,RM de Gurupi,25,True,True
+1709807,TO,Ipueiras,True,RM de Palmas,25,True,True
+1710508,TO,Itacajá,False,,25,True,True
+1710706,TO,Itaguatins,False,,25,True,True
+1710904,TO,Itapiratins,False,,25,True,True
+1711100,TO,Itaporã do Tocantins,False,,25,True,True
+1711506,TO,Jaú do Tocantins,True,RM de Gurupi,25,True,True
+1711803,TO,Juarina,False,,25,True,True
+1711902,TO,Lagoa da Confusão,True,RM de Gurupi,25,True,True
+1711951,TO,Lagoa do Tocantins,False,,25,True,True
+1712009,TO,Lajeado,True,RM de Palmas,25,True,True
+1712157,TO,Lavandeira,False,,25,True,True
+1712405,TO,Lizarda,False,,25,True,True
+1712454,TO,Luzinópolis,False,,25,True,True
+1712504,TO,Marianópolis do Tocantins,False,,25,True,True
+1712702,TO,Mateiros,False,,25,True,True
+1712801,TO,Maurilândia do Tocantins,False,,25,True,True
+1713205,TO,Miracema do Tocantins,True,RM de Palmas,25,True,True
+1713304,TO,Miranorte,True,RM de Palmas,25,True,True
+1713601,TO,Monte do Carmo,True,RM de Palmas,25,True,True
+1713700,TO,Monte Santo do Tocantins,False,,25,True,True
+1713809,TO,Palmeiras do Tocantins,False,,25,True,True
+1713957,TO,Muricilândia,False,,25,True,True
+1714203,TO,Natividade,False,,25,True,True
+1714302,TO,Nazaré,False,,25,True,True
+1714880,TO,Nova Olinda,False,,25,True,True
+1715002,TO,Nova Rosalândia,False,,25,True,True
+1715101,TO,Novo Acordo,False,,25,True,True
+1715150,TO,Novo Alegre,False,,25,True,True
+1715259,TO,Novo Jardim,False,,25,True,True
+1715507,TO,Oliveira de Fátima,True,RM de Palmas,25,True,True
+1715705,TO,Palmeirante,False,,25,True,True
+1715754,TO,Palmeirópolis,True,RM de Gurupi,25,True,True
+1716109,TO,Paraíso do Tocantins,True,RM de Palmas,25,True,True
+1716208,TO,Paranã,False,,25,True,True
+1716307,TO,Pau D'Arco,False,,25,True,True
+1716505,TO,Pedro Afonso,False,,25,True,True
+1716604,TO,Peixe,True,RM de Gurupi,25,True,True
+1716653,TO,Pequizeiro,False,,25,True,True
+1716703,TO,Colméia,False,,25,True,True
+1717008,TO,Pindorama do Tocantins,False,,25,True,True
+1717206,TO,Piraquê,False,,25,True,True
+1717503,TO,Pium,False,,25,True,True
+1717800,TO,Ponte Alta do Bom Jesus,False,,25,True,True
+1717909,TO,Ponte Alta do Tocantins,False,,25,True,True
+1718006,TO,Porto Alegre do Tocantins,False,,25,True,True
+1718204,TO,Porto Nacional,True,RM de Palmas,25,True,True
+1718303,TO,Praia Norte,False,,25,True,True
+1718402,TO,Presidente Kennedy,False,,25,True,True
+1718451,TO,Pugmil,True,RM de Palmas,25,True,True
+1718501,TO,Recursolândia,False,,25,True,True
+1718550,TO,Riachinho,False,,25,True,True
+1718659,TO,Rio da Conceição,False,,25,True,True
+1718709,TO,Rio dos Bois,False,,25,True,True
+1718758,TO,Rio Sono,False,,25,True,True
+1718808,TO,Sampaio,False,,25,True,True
+1718840,TO,Sandolândia,True,RM de Gurupi,25,True,True
+1718865,TO,Santa Fé do Araguaia,False,,25,True,True
+1718881,TO,Santa Maria do Tocantins,False,,25,True,True
+1718899,TO,Santa Rita do Tocantins,False,,25,True,True
+1718907,TO,Santa Rosa do Tocantins,False,,25,True,True
+1719004,TO,Santa Tereza do Tocantins,False,,25,True,True
+1720002,TO,Santa Terezinha do Tocantins,False,,25,True,True
+1720101,TO,São Bento do Tocantins,False,,25,True,True
+1720150,TO,São Félix do Tocantins,False,,24,False,True
+1720200,TO,São Miguel do Tocantins,False,,25,True,True
+1720259,TO,São Salvador do Tocantins,True,RM de Gurupi,25,True,True
+1720309,TO,São Sebastião do Tocantins,False,,25,True,True
+1720499,TO,São Valério,True,RM de Gurupi,25,True,True
+1720655,TO,Silvanópolis,True,RM de Palmas,25,True,True
+1720804,TO,Sítio Novo do Tocantins,False,,25,True,True
+1720853,TO,Sucupira,True,RM de Gurupi,25,True,True
+1720903,TO,Taguatinga,False,,25,True,True
+1720937,TO,Taipas do Tocantins,False,,25,True,True
+1720978,TO,Talismã,True,RM de Gurupi,25,True,True
+1721000,TO,Palmas,True,RM de Palmas,25,True,True
+1721109,TO,Tocantínia,True,RM de Palmas,25,True,True
+1721208,TO,Tocantinópolis,False,,25,True,True
+1721257,TO,Tupirama,False,,25,True,True
+1721307,TO,Tupiratins,False,,25,True,True
+1722081,TO,Wanderlândia,False,,25,True,True
+1722107,TO,Xambioá,False,,25,True,True
+2100055,MA,Açailândia,True,RM do Sudoeste Maranhense,25,True,True
+2100204,MA,Alcântara,True,RM da Grande São Luís,25,True,True
+2100402,MA,Altamira do Maranhão,False,,25,True,True
+2100436,MA,Alto Alegre do Maranhão,False,,25,True,True
+2100477,MA,Alto Alegre do Pindaré,False,,25,True,True
+2100501,MA,Alto Parnaíba,False,,25,True,True
+2100550,MA,Amapá do Maranhão,False,,25,True,True
+2100600,MA,Amarante do Maranhão,True,RM do Sudoeste Maranhense,25,True,True
+2100709,MA,Anajatuba,False,,25,True,True
+2100832,MA,Apicum-Açu,False,,25,True,True
+2100873,MA,Araguanã,False,,25,True,True
+2100956,MA,Arame,False,,25,True,True
+2101004,MA,Arari,False,,25,True,True
+2101103,MA,Axixá,True,RM da Grande São Luís,25,True,True
+2101202,MA,Bacabal,False,,25,True,True
+2101251,MA,Bacabeira,True,RM da Grande São Luís,25,True,True
+2101301,MA,Bacuri,False,,25,True,True
+2101350,MA,Bacurituba,False,,25,True,True
+2101400,MA,Balsas,False,,25,True,True
+2101608,MA,Barra do Corda,False,,25,True,True
+2101772,MA,Bela Vista do Maranhão,False,,25,True,True
+2101806,MA,Benedito Leite,False,,25,True,True
+2101905,MA,Bequimão,False,,25,True,True
+2101939,MA,Bernardo do Mearim,True,RM de Grande Pedreiras,25,True,True
+2101970,MA,Boa Vista do Gurupi,False,,25,True,True
+2102002,MA,Bom Jardim,False,,25,True,True
+2102036,MA,Bom Jesus das Selvas,False,,25,True,True
+2102077,MA,Bom Lugar,False,,25,True,True
+2102150,MA,Brejo de Areia,False,,25,True,True
+2102309,MA,Buriti Bravo,False,,25,True,True
+2102325,MA,Buriticupu,False,,25,True,True
+2102358,MA,Buritirana,True,RM do Sudoeste Maranhense,25,True,True
+2102374,MA,Cachoeira Grande,True,RM da Grande São Luís,25,True,True
+2102408,MA,Cajapió,False,,25,True,True
+2102507,MA,Cajari,False,,25,True,True
+2102556,MA,Campestre do Maranhão,True,RM do Sudoeste Maranhense,25,True,True
+2102606,MA,Cândido Mendes,False,,25,True,True
+2102705,MA,Cantanhede,False,,25,True,True
+2102754,MA,Capinzal do Norte,False,,25,True,True
+2102804,MA,Carolina,True,RM do Sudoeste Maranhense,25,True,True
+2102903,MA,Carutapera,False,,25,True,True
+2103109,MA,Cedral,False,,25,True,True
+2103125,MA,Central do Maranhão,False,,25,True,True
+2103158,MA,Centro do Guilherme,False,,25,True,True
+2103174,MA,Centro Novo do Maranhão,False,,25,True,True
+2103257,MA,Cidelândia,True,RM do Sudoeste Maranhense,25,True,True
+2103307,MA,Codó,False,,25,True,True
+2103505,MA,Colinas,False,,25,True,True
+2103554,MA,Conceição do Lago-Açu,False,,25,True,True
+2103604,MA,Coroatá,False,,25,True,True
+2103703,MA,Cururupu,False,,25,True,True
+2103752,MA,Davinópolis,True,RM do Sudoeste Maranhense,25,True,True
+2103802,MA,Dom Pedro,False,,25,True,True
+2104008,MA,Esperantinópolis,False,,25,True,True
+2104057,MA,Estreito,True,RM do Sudoeste Maranhense,25,True,True
+2104073,MA,Feira Nova do Maranhão,False,,25,True,True
+2104081,MA,Fernando Falcão,False,,25,True,True
+2104099,MA,Formosa da Serra Negra,False,,25,True,True
+2104107,MA,Fortaleza dos Nogueiras,False,,25,True,True
+2104206,MA,Fortuna,False,,25,True,True
+2104305,MA,Godofredo Viana,False,,25,True,True
+2104404,MA,Gonçalves Dias,False,,25,True,True
+2104503,MA,Governador Archer,False,,25,True,True
+2104552,MA,Governador Edison Lobão,True,RM do Sudoeste Maranhense,25,True,True
+2104602,MA,Governador Eugênio Barros,False,,25,True,True
+2104628,MA,Governador Luiz Rocha,False,,25,True,True
+2104651,MA,Governador Newton Bello,False,,25,True,True
+2104677,MA,Governador Nunes Freire,False,,25,True,True
+2104701,MA,Graça Aranha,False,,25,True,True
+2104800,MA,Grajaú,False,,25,True,True
+2104909,MA,Guimarães,False,,25,True,True
+2105104,MA,Icatu,True,RM da Grande São Luís,25,True,True
+2105153,MA,Igarapé do Meio,False,,25,True,True
+2105203,MA,Igarapé Grande,True,RM de Grande Pedreiras,25,True,True
+2105302,MA,Imperatriz,True,RM do Sudoeste Maranhense,25,True,True
+2105351,MA,Itaipava do Grajaú,False,,25,True,True
+2105401,MA,Itapecuru Mirim,False,,25,True,True
+2105427,MA,Itinga do Maranhão,True,RM do Sudoeste Maranhense,25,True,True
+2105450,MA,Jatobá,False,,25,True,True
+2105476,MA,Jenipapo dos Vieiras,False,,25,True,True
+2105500,MA,João Lisboa,True,RM do Sudoeste Maranhense,25,True,True
+2105609,MA,Joselândia,True,RM de Grande Pedreiras,25,True,True
+2105658,MA,Junco do Maranhão,False,,25,True,True
+2105708,MA,Lago da Pedra,False,,25,True,True
+2105807,MA,Lago do Junco,False,,25,True,True
+2105906,MA,Lago Verde,False,,25,True,True
+2105948,MA,Lago dos Rodrigues,True,RM de Grande Pedreiras,25,True,True
+2105963,MA,Lagoa Grande do Maranhão,False,,25,True,True
+2105989,MA,Lajeado Novo,True,RM do Sudoeste Maranhense,25,True,True
+2106003,MA,Lima Campos,True,RM de Grande Pedreiras,25,True,True
+2106102,MA,Loreto,False,,25,True,True
+2106201,MA,Luís Domingues,False,,25,True,True
+2106326,MA,Maracaçumé,False,,25,True,True
+2106359,MA,Marajá do Sena,False,,25,True,True
+2106375,MA,Maranhãozinho,False,,25,True,True
+2106508,MA,Matinha,False,,25,True,True
+2106631,MA,Matões do Norte,False,,25,True,True
+2106706,MA,Mirador,False,,25,True,True
+2106755,MA,Miranda do Norte,False,,25,True,True
+2106805,MA,Mirinzal,False,,25,True,True
+2106904,MA,Monção,False,,25,True,True
+2107001,MA,Montes Altos,True,RM do Sudoeste Maranhense,25,True,True
+2107100,MA,Morros,True,RM da Grande São Luís,25,True,True
+2107258,MA,Nova Colinas,False,,25,True,True
+2107308,MA,Nova Iorque,False,,25,True,True
+2107357,MA,Nova Olinda do Maranhão,False,,25,True,True
+2107407,MA,Olho d'Água das Cunhãs,False,,25,True,True
+2107456,MA,Olinda Nova do Maranhão,False,,25,True,True
+2107506,MA,Paço do Lumiar,True,RM da Grande São Luís,25,True,True
+2107605,MA,Palmeirândia,False,,25,True,True
+2107704,MA,Paraibano,False,,25,True,True
+2108009,MA,Pastos Bons,False,,25,True,True
+2108108,MA,Paulo Ramos,False,,25,True,True
+2108207,MA,Pedreiras,True,RM de Grande Pedreiras,25,True,True
+2108256,MA,Pedro do Rosário,False,,25,True,True
+2108306,MA,Penalva,False,,25,True,True
+2108405,MA,Peri Mirim,False,,25,True,True
+2108454,MA,Peritoró,False,,25,True,True
+2108504,MA,Pindaré-Mirim,False,,25,True,True
+2108603,MA,Pinheiro,False,,25,True,True
+2108702,MA,Pio XII,False,,25,True,True
+2108801,MA,Pirapemas,False,,25,True,True
+2108900,MA,Poção de Pedras,True,RM de Grande Pedreiras,25,True,True
+2109007,MA,Porto Franco,True,RM do Sudoeste Maranhense,25,True,True
+2109056,MA,Porto Rico do Maranhão,False,,25,True,True
+2109106,MA,Presidente Dutra,False,,25,True,True
+2109205,MA,Presidente Juscelino,True,RM da Grande São Luís,25,True,True
+2109239,MA,Presidente Médici,False,,25,True,True
+2109270,MA,Presidente Sarney,False,,25,True,True
+2109304,MA,Presidente Vargas,False,,25,True,True
+2109452,MA,Raposa,True,RM da Grande São Luís,25,True,True
+2109502,MA,Riachão,False,,25,True,True
+2109551,MA,Ribamar Fiquene,True,RM do Sudoeste Maranhense,25,True,True
+2109601,MA,Rosário,True,RM da Grande São Luís,25,True,True
+2109700,MA,Sambaíba,False,,25,True,True
+2109759,MA,Santa Filomena do Maranhão,False,,25,True,True
+2109809,MA,Santa Helena,False,,25,True,True
+2109908,MA,Santa Inês,False,,25,True,True
+2110005,MA,Santa Luzia,False,,25,True,True
+2110039,MA,Santa Luzia do Paruá,False,,25,True,True
+2110203,MA,Santa Rita,True,RM da Grande São Luís,25,True,True
+2110302,MA,Santo Antônio dos Lopes,False,,25,True,True
+2110500,MA,São Bento,False,,25,True,True
+2110658,MA,São Domingos do Azeitão,False,,25,True,True
+2110708,MA,São Domingos do Maranhão,False,,25,True,True
+2110807,MA,São Félix de Balsas,False,,25,True,True
+2110856,MA,São Francisco do Brejão,True,RM do Sudoeste Maranhense,25,True,True
+2111003,MA,São João Batista,False,,25,True,True
+2111029,MA,São João do Carú,False,,25,True,True
+2111052,MA,São João do Paraíso,True,RM do Sudoeste Maranhense,25,True,True
+2111078,MA,São João do Soter,False,,25,True,True
+2111201,MA,São José de Ribamar,True,RM da Grande São Luís,25,True,True
+2111250,MA,São José dos Basílios,False,,25,True,True
+2111300,MA,São Luís,True,RM da Grande São Luís,25,True,True
+2111409,MA,São Luís Gonzaga do Maranhão,False,,25,True,True
+2111508,MA,São Mateus do Maranhão,False,,25,True,True
+2111532,MA,São Pedro da Água Branca,True,RM do Sudoeste Maranhense,25,True,True
+2111573,MA,São Pedro dos Crentes,False,,25,True,True
+2111607,MA,São Raimundo das Mangabeiras,False,,25,True,True
+2111631,MA,São Raimundo do Doca Bezerra,False,,25,True,True
+2111672,MA,São Roberto,False,,25,True,True
+2111706,MA,São Vicente Ferrer,False,,25,True,True
+2111722,MA,Satubinha,False,,25,True,True
+2111748,MA,Senador Alexandre Costa,False,,25,True,True
+2111763,MA,Senador La Rocque,True,RM do Sudoeste Maranhense,25,True,True
+2111789,MA,Serrano do Maranhão,False,,25,True,True
+2111805,MA,Sítio Novo,True,RM do Sudoeste Maranhense,25,True,True
+2111904,MA,Sucupira do Norte,False,,25,True,True
+2112001,MA,Tasso Fragoso,False,,25,True,True
+2112100,MA,Timbiras,False,,25,True,True
+2112233,MA,Trizidela do Vale,True,RM de Grande Pedreiras,25,True,True
+2112274,MA,Tufilândia,False,,25,True,True
+2112308,MA,Tuntum,False,,25,True,True
+2112407,MA,Turiaçu,False,,25,True,True
+2112456,MA,Turilândia,False,,25,True,True
+2112704,MA,Vargem Grande,False,,25,True,True
+2112803,MA,Viana,False,,25,True,True
+2112852,MA,Vila Nova dos Martírios,True,RM do Sudoeste Maranhense,25,True,True
+2112902,MA,Vitória do Mearim,False,,25,True,True
+2113009,MA,Vitorino Freire,False,,25,True,True
+2114007,MA,Zé Doca,False,,25,True,True
+5100102,MT,Acorizal,True,RM do Vale do Rio Cuiabá,25,True,True
+5100201,MT,Água Boa,False,,25,True,True
+5100250,MT,Alta Floresta,False,,25,True,True
+5100300,MT,Alto Araguaia,False,,25,True,True
+5100359,MT,Alto Boa Vista,False,,25,True,True
+5100409,MT,Alto Garças,False,,25,True,True
+5100508,MT,Alto Paraguai,False,,25,True,True
+5100607,MT,Alto Taquari,False,,25,True,True
+5100805,MT,Apiacás,False,,25,True,True
+5101001,MT,Araguaiana,False,,25,True,True
+5101209,MT,Araguainha,False,,25,True,True
+5101258,MT,Araputanga,False,,25,True,True
+5101308,MT,Arenápolis,False,,25,True,True
+5101407,MT,Aripuanã,False,,25,True,True
+5101605,MT,Barão de Melgaço,True,RM do Vale do Rio Cuiabá,25,True,True
+5101704,MT,Barra do Bugres,False,,25,True,True
+5101803,MT,Barra do Garças,False,,25,True,True
+5101852,MT,Bom Jesus do Araguaia,False,,24,False,False
+5101902,MT,Brasnorte,False,,25,True,True
+5102504,MT,Cáceres,False,,25,True,True
+5102603,MT,Campinápolis,False,,25,True,True
+5102637,MT,Campo Novo do Parecis,False,,25,True,True
+5102678,MT,Campo Verde,True,RM do Vale do Rio Cuiabá,25,True,True
+5102686,MT,Campos de Júlio,False,,25,True,True
+5102694,MT,Canabrava do Norte,False,,25,True,True
+5102702,MT,Canarana,False,,25,True,True
+5102793,MT,Carlinda,False,,25,True,True
+5102850,MT,Castanheira,False,,25,True,True
+5103007,MT,Chapada dos Guimarães,True,RM do Vale do Rio Cuiabá,25,True,True
+5103056,MT,Cláudia,False,,25,True,True
+5103106,MT,Cocalinho,False,,25,True,True
+5103205,MT,Colíder,False,,25,True,True
+5103254,MT,Colniza,False,,24,False,False
+5103304,MT,Comodoro,False,,25,True,True
+5103353,MT,Confresa,False,,25,True,True
+5103361,MT,Conquista D'Oeste,False,,24,False,False
+5103379,MT,Cotriguaçu,False,,25,True,True
+5103403,MT,Cuiabá,True,RM do Vale do Rio Cuiabá,25,True,True
+5103437,MT,Curvelândia,False,,24,False,False
+5103452,MT,Denise,False,,25,True,True
+5103502,MT,Diamantino,False,,25,True,True
+5103601,MT,Dom Aquino,False,,25,True,True
+5103700,MT,Feliz Natal,False,,25,True,True
+5103809,MT,Figueirópolis D'Oeste,False,,25,True,True
+5103858,MT,Gaúcha do Norte,False,,24,False,True
+5103908,MT,General Carneiro,False,,25,True,True
+5103957,MT,Glória D'Oeste,False,,25,True,True
+5104104,MT,Guarantã do Norte,False,,25,True,True
+5104203,MT,Guiratinga,False,,25,True,True
+5104500,MT,Indiavaí,False,,25,True,True
+5104526,MT,Ipiranga do Norte,False,,20,False,False
+5104542,MT,Itanhangá,False,,20,False,False
+5104559,MT,Itaúba,False,,25,True,True
+5104609,MT,Itiquira,False,,25,True,True
+5104807,MT,Jaciara,False,,25,True,True
+5104906,MT,Jangada,True,RM do Vale do Rio Cuiabá,25,True,True
+5105002,MT,Jauru,False,,25,True,True
+5105101,MT,Juara,False,,25,True,True
+5105150,MT,Juína,False,,25,True,True
+5105176,MT,Juruena,False,,25,True,True
+5105200,MT,Juscimeira,False,,25,True,True
+5105234,MT,Lambari D'Oeste,False,,25,True,True
+5105259,MT,Lucas do Rio Verde,False,,25,True,True
+5105309,MT,Luciara,False,,25,True,True
+5105507,MT,Vila Bela da Santíssima Trindade,False,,25,True,True
+5105580,MT,Marcelândia,False,,25,True,True
+5105606,MT,Matupá,False,,25,True,True
+5105622,MT,Mirassol d'Oeste,False,,25,True,True
+5105903,MT,Nobres,True,RM do Vale do Rio Cuiabá,25,True,True
+5106000,MT,Nortelândia,False,,25,True,True
+5106109,MT,Nossa Senhora do Livramento,True,RM do Vale do Rio Cuiabá,25,True,True
+5106158,MT,Nova Bandeirantes,False,,25,True,True
+5106174,MT,Nova Nazaré,False,,24,False,False
+5106182,MT,Nova Lacerda,False,,25,True,True
+5106190,MT,Nova Santa Helena,False,,24,False,False
+5106208,MT,Nova Brasilândia,True,RM do Vale do Rio Cuiabá,25,True,True
+5106216,MT,Nova Canaã do Norte,False,,25,True,True
+5106224,MT,Nova Mutum,False,,25,True,True
+5106232,MT,Nova Olímpia,False,,25,True,True
+5106240,MT,Nova Ubiratã,False,,25,True,True
+5106257,MT,Nova Xavantina,False,,25,True,True
+5106265,MT,Novo Mundo,False,,25,True,True
+5106273,MT,Novo Horizonte do Norte,False,,25,True,True
+5106281,MT,Novo São Joaquim,False,,25,True,True
+5106299,MT,Paranaíta,False,,25,True,True
+5106307,MT,Paranatinga,False,,25,True,True
+5106315,MT,Novo Santo Antônio,False,,24,False,False
+5106372,MT,Pedra Preta,False,,25,True,True
+5106422,MT,Peixoto de Azevedo,False,,25,True,True
+5106455,MT,Planalto da Serra,True,RM do Vale do Rio Cuiabá,25,True,True
+5106505,MT,Poconé,True,RM do Vale do Rio Cuiabá,25,True,True
+5106653,MT,Pontal do Araguaia,False,,25,True,True
+5106703,MT,Ponte Branca,False,,25,True,True
+5106752,MT,Pontes e Lacerda,False,,25,True,True
+5106778,MT,Porto Alegre do Norte,False,,25,True,True
+5106802,MT,Porto dos Gaúchos,False,,25,True,True
+5106828,MT,Porto Esperidião,False,,25,True,True
+5106851,MT,Porto Estrela,False,,25,True,True
+5107008,MT,Poxoréu,False,,25,True,True
+5107040,MT,Primavera do Leste,False,,25,True,True
+5107065,MT,Querência,False,,25,True,True
+5107107,MT,São José dos Quatro Marcos,False,,25,True,True
+5107156,MT,Reserva do Cabaçal,False,,25,True,True
+5107180,MT,Ribeirão Cascalheira,False,,25,True,True
+5107198,MT,Ribeirãozinho,False,,25,True,True
+5107206,MT,Rio Branco,False,,25,True,True
+5107248,MT,Santa Carmem,False,,25,True,True
+5107263,MT,Santo Afonso,False,,25,True,True
+5107297,MT,São José do Povo,False,,25,True,True
+5107305,MT,São José do Rio Claro,False,,25,True,True
+5107354,MT,São José do Xingu,False,,25,True,True
+5107404,MT,São Pedro da Cipa,False,,25,True,True
+5107578,MT,Rondolândia,False,,24,False,False
+5107602,MT,Rondonópolis,False,,25,True,True
+5107701,MT,Rosário Oeste,True,RM do Vale do Rio Cuiabá,25,True,True
+5107743,MT,Santa Cruz do Xingu,False,,24,False,False
+5107750,MT,Salto do Céu,False,,25,True,True
+5107768,MT,Santa Rita do Trivelato,False,,24,False,False
+5107776,MT,Santa Terezinha,False,,25,True,True
+5107792,MT,Santo Antônio do Leste,False,,24,False,False
+5107800,MT,Santo Antônio do Leverger,True,RM do Vale do Rio Cuiabá,25,True,True
+5107859,MT,São Félix do Araguaia,False,,25,True,True
+5107875,MT,Sapezal,False,,25,True,True
+5107883,MT,Serra Nova Dourada,False,,24,False,False
+5107909,MT,Sinop,False,,25,True,True
+5107925,MT,Sorriso,False,,25,True,True
+5107941,MT,Tabaporã,False,,25,True,True
+5107958,MT,Tangará da Serra,False,,25,True,True
+5108006,MT,Tapurah,False,,25,True,True
+5108055,MT,Terra Nova do Norte,False,,25,True,True
+5108105,MT,Tesouro,False,,25,True,True
+5108204,MT,Torixoréu,False,,25,True,True
+5108303,MT,União do Sul,False,,25,True,True
+5108352,MT,Vale de São Domingos,False,,24,False,False
+5108402,MT,Várzea Grande,True,RM do Vale do Rio Cuiabá,25,True,True
+5108501,MT,Vera,False,,25,True,True
+5108600,MT,Vila Rica,False,,25,True,True
+5108808,MT,Nova Guarita,False,,25,True,True
+5108857,MT,Nova Marilândia,False,,25,True,True
+5108907,MT,Nova Maringá,False,,25,True,True
+5108956,MT,Nova Monte Verde,False,,25,True,True

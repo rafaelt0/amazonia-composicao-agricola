@@ -1,0 +1,61 @@
+categoria,crop_id,cultura,grupo,ha_2000,ha_2017,ha_2024,var_2000_2024_pct,var_2017_2024_pct
+Grupo F (9 alimentares),40102,Arroz (em casca),Metropolitanos,188351.0,124088.0,121409.0,-35.54109083572692,-2.1589517116884838
+Grupo F (9 alimentares),40102,Arroz (em casca),Demais municípios,1526555.0,426707.0,289859.0,-81.01221377546175,-32.0707183149093
+Grupo F (9 alimentares),40112,Feijão (em grão),Metropolitanos,19538.0,33628.0,50161.0,156.73559217934283,49.16438682050672
+Grupo F (9 alimentares),40112,Feijão (em grão),Demais municípios,248579.0,339045.0,249258.0,0.2731525993748374,-26.482325355041368
+Grupo F (9 alimentares),40119,Mandioca,Metropolitanos,63146.0,97445.0,69648.0,10.296772558831924,-28.52583508645903
+Grupo F (9 alimentares),40119,Mandioca,Demais municípios,518057.0,471736.0,390039.0,-24.711180429952684,-17.31837298828158
+Grupo F (9 alimentares),40104,Batata-doce,Metropolitanos,243.0,521.0,435.0,79.01234567901234,-16.50671785028791
+Grupo F (9 alimentares),40104,Batata-doce,Demais municípios,212.0,491.0,495.0,133.49056603773585,0.8146639511201537
+Grupo F (9 alimentares),40136,Banana (cacho),Metropolitanos,21190.0,22724.0,20203.0,-4.657857479943372,-11.093997535645128
+Grupo F (9 alimentares),40136,Banana (cacho),Demais municípios,139596.0,71323.0,65829.0,-52.84320467635175,-7.702985011847508
+Grupo F (9 alimentares),40092,Abacaxi,Metropolitanos,3598.0,4796.0,3622.0,0.6670372429127269,-24.478732276897418
+Grupo F (9 alimentares),40092,Abacaxi,Demais municípios,16768.0,19420.0,16880.0,0.6679389312977069,-13.07929969104017
+Grupo F (9 alimentares),40120,Melancia,Metropolitanos,4341.0,9884.0,4886.0,12.55471089610689,-50.56657223796034
+Grupo F (9 alimentares),40120,Melancia,Demais municípios,12046.0,15102.0,14280.0,18.545575294703642,-5.4429876837505
+Grupo F (9 alimentares),40151,Laranja,Metropolitanos,3736.0,5257.0,3484.0,-6.745182012847961,-33.72645995815103
+Grupo F (9 alimentares),40151,Laranja,Demais municípios,17757.0,19559.0,16390.0,-7.69837247282762,-16.20225982923462
+Grupo F (9 alimentares),40261,Mamão,Metropolitanos,1776.0,1613.0,1329.0,-25.168918918918916,-17.606943583384993
+Grupo F (9 alimentares),40261,Mamão,Demais municípios,1759.0,1504.0,1615.0,-8.186469584991475,7.380319148936176
+Grupo G (soja e milho),40124,Soja (em grão),Metropolitanos,128662.0,942980.0,1590908.0,1136.5018420357214,68.71068315340729
+Grupo G (soja e milho),40124,Soja (em grão),Demais municípios,3020745.0,9774072.0,14119955.0,367.43286838180643,44.4633823037113
+Grupo G (soja e milho),40122,Milho (em grão),Metropolitanos,116993.0,316600.0,535840.0,358.01030830904415,69.24826279216678
+Grupo G (soja e milho),40122,Milho (em grão),Demais municípios,1385976.0,5227342.0,7660472.0,452.71317829457365,46.54621794403351
+Alimentares excluídas (série 2000-2024),40145,Coco-da-baía*,Metropolitanos,1545.0,2313.0,1845.0,19.41747572815533,-20.23346303501945
+Alimentares excluídas (série 2000-2024),40145,Coco-da-baía*,Demais municípios,18922.0,20414.0,17975.0,-5.004756368248597,-11.94768296267268
+Alimentares excluídas (série 2000-2024),40152,Limão,Metropolitanos,586.0,1374.0,1715.0,192.66211604095562,24.818049490538563
+Alimentares excluídas (série 2000-2024),40152,Limão,Demais municípios,1075.0,4641.0,5569.0,418.04651162790697,19.995690583925875
+Alimentares excluídas (série 2000-2024),40263,Maracujá,Metropolitanos,961.0,2102.0,1824.0,89.80228928199791,-13.225499524262608
+Alimentares excluídas (série 2000-2024),40263,Maracujá,Demais municípios,2904.0,1953.0,2521.0,-13.18870523415978,29.08346134152586
+Alimentares excluídas (série 2000-2024),40143,Castanha de caju,Metropolitanos,436.0,145.0,41.0,-90.59633027522935,-71.72413793103448
+Alimentares excluídas (série 2000-2024),40143,Castanha de caju,Demais municípios,11998.0,5162.0,2026.0,-83.11385230871812,-60.75164664858582
+Alimentares excluídas (série 2000-2024),40101,Amendoim (em casca),Metropolitanos,0.0,245.0,242.0,,-1.224489795918371
+Alimentares excluídas (série 2000-2024),40101,Amendoim (em casca),Demais municípios,446.0,395.0,1424.0,219.28251121076232,260.50632911392404
+Alimentares excluídas (série 2000-2024),40126,Tomate,Metropolitanos,554.0,208.0,302.0,-45.48736462093863,45.192307692307686
+Alimentares excluídas (série 2000-2024),40126,Tomate,Demais municípios,1341.0,709.0,487.0,-63.68381804623415,-31.311706629055003
+Alimentares excluídas (série 2000-2024),40149,Goiaba,Metropolitanos,29.0,480.0,209.0,620.6896551724138,-56.458333333333336
+Alimentares excluídas (série 2000-2024),40149,Goiaba,Demais municípios,309.0,444.0,518.0,67.63754045307444,16.666666666666675
+Alimentares excluídas (série 2000-2024),40266,Palmito,Metropolitanos,995.0,1040.0,25.0,-97.48743718592965,-97.59615384615384
+Alimentares excluídas (série 2000-2024),40266,Palmito,Demais municípios,475.0,1847.0,695.0,46.31578947368422,-62.3714131023281
+Alimentares excluídas (série 2000-2024),40262,Manga,Metropolitanos,1279.0,887.0,117.0,-90.852228303362,-86.80947012401353
+Alimentares excluídas (série 2000-2024),40262,Manga,Demais municípios,1441.0,242.0,347.0,-75.91950034698127,43.388429752066116
+Alimentares excluídas (série 2000-2024),40111,Fava (em grão),Metropolitanos,297.0,41.0,22.0,-92.5925925925926,-46.34146341463414
+Alimentares excluídas (série 2000-2024),40111,Fava (em grão),Demais municípios,817.0,289.0,392.0,-52.01958384332925,35.64013840830449
+Alimentares excluídas (série 2000-2024),40271,Tangerina,Metropolitanos,334.0,290.0,148.0,-55.68862275449102,-48.96551724137931
+Alimentares excluídas (série 2000-2024),40271,Tangerina,Demais municípios,493.0,923.0,252.0,-48.884381338742386,-72.69772481040087
+Alimentares excluídas (série 2000-2024),40121,Melão,Metropolitanos,175.0,75.0,94.0,-46.285714285714285,25.333333333333343
+Alimentares excluídas (série 2000-2024),40121,Melão,Demais municípios,144.0,106.0,122.0,-15.277777777777779,15.094339622641506
+Alimentares excluídas (série 2000-2024),40129,Abacate,Metropolitanos,254.0,83.0,29.0,-88.58267716535433,-65.06024096385542
+Alimentares excluídas (série 2000-2024),40129,Abacate,Demais municípios,966.0,148.0,85.0,-91.2008281573499,-42.567567567567565
+Alimentares excluídas (série 2000-2024),40274,Uva,Metropolitanos,8.0,1.0,7.0,-12.5,600.0
+Alimentares excluídas (série 2000-2024),40274,Uva,Demais municípios,226.0,75.0,15.0,-93.36283185840708,-80.0
+Alimentares excluídas (série 2000-2024),40107,Cebola,Metropolitanos,0.0,0.0,0.0,,
+Alimentares excluídas (série 2000-2024),40107,Cebola,Demais municípios,0.0,28.0,0.0,,-100.0
+Alimentares excluídas (série 2000-2024),40105,Batata-inglesa,Metropolitanos,0.0,0.0,0.0,,
+Alimentares excluídas (série 2000-2024),40105,Batata-inglesa,Demais municípios,0.0,3.0,0.0,,-100.0
+Alimentares excluídas (série 2000-2024),40260,Maçã,Metropolitanos,0.0,0.0,0.0,,
+Alimentares excluídas (série 2000-2024),40260,Maçã,Demais municípios,0.0,13.0,0.0,,-100.0
+Alimentares excluídas (série 2000-2024),40148,Figo,Metropolitanos,3.0,0.0,0.0,-100.0,
+Alimentares excluídas (série 2000-2024),40148,Figo,Demais municípios,8.0,0.0,0.0,-100.0,
+Açaí (série incompleta desde 2000),45982,Açaí,Metropolitanos,0.0,13722.0,21650.0,,57.77583442646845
+Açaí (série incompleta desde 2000),45982,Açaí,Demais municípios,0.0,179976.0,241129.0,,33.97841934480152
