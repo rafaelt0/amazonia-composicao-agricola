@@ -318,6 +318,11 @@ Os resultados permitem responder diretamente à pergunta central: embora a parti
 
 Complementarmente, o cruzamento com o MapBiomas evidencia que a perda de vegetação nativa e o avanço de pastagem e soja mapeada coexistem tanto com trajetórias de retração quanto de expansão alimentar, reforçando a necessidade de evitar atribuições causais diretas a partir de dados agregados. O exercício com os custos da Conab e os preços implícitos da PAM em 2024, por sua vez, ilustra a assimetria de rentabilidade e de sensibilidade à produtividade entre um sistema mecanizado de soja em alta escala e um sistema familiar tradicional de mandioca intensivo em mão de obra. Em conjunto, os achados mostram que discutir segurança alimentar e uso da terra na Amazônia Legal exige distinguir queda relativa de retração absoluta, observar a heterogeneidade municipal sob os saldos agregados e considerar o papel de culturas em ascensão, como o açaí, em agendas futuras de pesquisa.
 
+\section*{Reprodutibilidade}
+\addcontentsline{toc}{section}{Reprodutibilidade}
+
+Todos os arquivos do projeto --- bases brutas (\texttt{data/raw/}), dados tratados (\texttt{data/processed/}), scripts em Python (\texttt{src/}), tabelas e gráficos (\texttt{outputs/}), dependências (\texttt{pyproject.toml}, \texttt{uv.lock}) e código-fonte LaTeX (\texttt{entrega\_final.tex}) --- estão disponíveis no repositório público \url{https://github.com/rafaelt0/amazonia-composicao-agricola}. Para reproduzir o pipeline completo, basta instalar o ambiente com \texttt{uv sync -{}-frozen} e executar \texttt{uv run python src/run\_all.py} (ou a partir de \texttt{src/build\_universe.py} para execução \textit{offline}); instruções detalhadas constam no \texttt{README.md}.
+
 \section*{Uso de inteligência artificial}
 \addcontentsline{toc}{section}{Uso de inteligência artificial}
 
