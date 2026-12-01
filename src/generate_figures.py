@@ -16,7 +16,7 @@ import matplotlib.patches as mpatches
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.collections import PatchCollection
+from matplotlib.collections import LineCollection, PatchCollection
 from matplotlib.patches import Polygon
 from matplotlib.ticker import FuncFormatter
 
@@ -232,6 +232,7 @@ def plot_fig2_map_amazonia() -> None:
     patches_a, colors_a = [], []
     patches_b, colors_b = [], []
     cerrado_patches = []
+    cerrado_edge_counts: dict[tuple[tuple[float, float], tuple[float, float]], int] = {}
 
     for feat in mun_gj.get("features", []):
         cod = str(feat.get("properties", {}).get("codarea", "")).strip()
@@ -253,6 +254,14 @@ def plot_fig2_map_amazonia() -> None:
             colors_b.append(col_b)
             if is_cerrado:
                 cerrado_patches.append(Polygon(ring, closed=True))
+                pts = [(round(float(x), 4), round(float(y), 4)) for x, y in ring]
+                for p1, p2 in zip(pts[:-1], pts[1:]):
+                    if p1 == p2:
+                        continue
+                    edge = (p1, p2) if p1 < p2 else (p2, p1)
+                    cerrado_edge_counts[edge] = cerrado_edge_counts.get(edge, 0) + 1
+
+    cerrado_boundary_segs = [list(edge) for edge, cnt in cerrado_edge_counts.items() if cnt == 1]
 
     panels = [
         (axes[0], patches_a, colors_a, df_colors, df_labels, "A. Variação da área alimentar municipal (\u0394F, ha)"),
@@ -263,20 +272,48 @@ def plot_fig2_map_amazonia() -> None:
         pc = PatchCollection(patches, facecolors=colors, edgecolors="#888888", linewidths=0.14, zorder=2)
         ax.add_collection(pc)
 
-        # Subtle hatching over Cerrado municipalities to visually mark the Amazonia/Cerrado regulatory divide
+        # High-contrast hatching + haloed boundary contour over Cerrado municipalities
         if cerrado_patches:
-            pc_cer = PatchCollection(
+            pc_cer_light = PatchCollection(
                 cerrado_patches,
                 facecolors="none",
-                edgecolors="#555555",
+                edgecolors="#ffffff",
                 linewidths=0.0,
-                hatch="////",
-                alpha=0.22,
+                hatch="///",
+                alpha=0.34,
                 zorder=3,
             )
-            ax.add_collection(pc_cer)
+            ax.add_collection(pc_cer_light)
+            pc_cer_dark = PatchCollection(
+                cerrado_patches,
+                facecolors="none",
+                edgecolors="#1a1a1a",
+                linewidths=0.0,
+                hatch="///",
+                alpha=0.38,
+                zorder=3.1,
+            )
+            ax.add_collection(pc_cer_dark)
 
         _draw_state_borders(ax, uf_gj)
+
+        if cerrado_boundary_segs:
+            lc_halo = LineCollection(
+                cerrado_boundary_segs,
+                colors="#ffffff",
+                linewidths=2.1,
+                alpha=0.85,
+                zorder=4.5,
+            )
+            lc_border = LineCollection(
+                cerrado_boundary_segs,
+                colors="#111111",
+                linewidths=1.15,
+                linestyles="--",
+                zorder=4.6,
+            )
+            ax.add_collection(lc_halo)
+            ax.add_collection(lc_border)
 
         ax.set_xlim(-74.5, -43.5)
         ax.set_ylim(-18.5, 5.8)
@@ -290,7 +327,7 @@ def plot_fig2_map_amazonia() -> None:
         ]
         handles.append(mpatches.Patch(facecolor="#d9d9d9", edgecolor="#555555", linewidth=0.5, label="Fora da amostra (n = 26)"))
         handles.append(
-            mpatches.Patch(facecolor="white", edgecolor="#555555", linewidth=0.5, hatch="////", alpha=0.5, label="Predominância Cerrado")
+            mpatches.Patch(facecolor="white", edgecolor="#111111", linewidth=0.8, linestyle="--", hatch="///", alpha=0.75, label="Predominância Cerrado")
         )
         ax.legend(
             handles=handles,
