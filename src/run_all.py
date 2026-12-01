@@ -1,4 +1,4 @@
-"""Run the complete Section 5 empirical pipeline end-to-end."""
+"""Run the complete empirical pipeline end-to-end (PAM x MapBiomas)."""
 
 from __future__ import annotations
 
@@ -7,10 +7,11 @@ import sys
 
 SCRIPTS = [
     "src/download_pam.py",
+    "src/download_geometries.py",
     "src/build_universe.py",
     "src/analysis_shapley.py",
     "src/analysis_municipal_mapbiomas.py",
-    "src/analysis_costs.py",
+    "src/analysis_extensions.py",
     "src/generate_figures.py",
 ]
 
