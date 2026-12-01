@@ -132,26 +132,28 @@ def download_all_crops_key_years(valid_muns: set[str]) -> pd.DataFrame:
     return df
 
 
-def download_conab_municipalities_pam() -> pd.DataFrame:
-    """Download PAM 2024 variables (8331, 216, 214, 112, 215) for Santa Luzia-MA and Balsas-MA."""
-    csv_path = PROCESSED_DIR / "pam_2024_conab_muns.csv"
-    # Find codes for Santa Luzia (MA) and Balsas (MA)
-    amz = pd.read_excel(RAW_DIR / "Municipios_da_Amazonia_Legal_2022.ods", engine="odf")
-    ma = amz[amz["SIGLA_UF"] == "MA"]
-    targets = ma[ma["NM_MUN"].isin(["Santa Luzia", "Balsas"])]
-    print("Target MA municipalities for Conab comparison:")
-    print(targets[["CD_MUN", "NM_MUN", "SIGLA_UF"]])
+def download_core_production_key_years(valid_muns: set[str]) -> pd.DataFrame:
+    """Download PAM quantity produced (var 214, tonnes) for core crops in 2000, 2017, and 2024."""
+    csv_path = PROCESSED_DIR / "pam_production_2000_2017_2024.csv"
+    if csv_path.exists():
+        print(f"Using cached {csv_path}")
+        return pd.read_csv(csv_path, dtype={"cd_mun": str, "crop_id": str, "var_id": str})
 
-    mun_codes = ",".join(targets["CD_MUN"].astype(str).tolist())
-    valid_muns = set(targets["CD_MUN"].astype(str).tolist())
-    url = (
-        f"{BASE_URL}/periodos/2024/variaveis/8331|216|214|112|215"
-        f"?localidades=N6[{mun_codes}]&classificacao=782[40119,40124]"
-    )
-    print(f"Fetching PAM 2024 for Santa Luzia-MA & Balsas-MA...")
-    data = fetch_json(url)
-    rows = parse_ibge_v3_series(data, valid_muns)
-    df = pd.DataFrame(rows)
+    crop_ids = [k for k in CORE_CROPS.keys() if k != "0"]
+    crop_list = ",".join(crop_ids)
+    all_rows = []
+    for uf in LEGAL_AMAZON_UFS:
+        url = (
+            f"{BASE_URL}/periodos/2000|2017|2024/variaveis/214"
+            f"?localidades=N6[N3[{uf}]]&classificacao=782[{crop_list}]"
+        )
+        print(f"Fetching PAM production (var 214, 2000/2017/2024) for UF {uf}...")
+        data = fetch_json(url)
+        rows = parse_ibge_v3_series(data, valid_muns)
+        print(f"  -> {len(rows)} rows")
+        all_rows.extend(rows)
+
+    df = pd.DataFrame(all_rows)
     df.to_csv(csv_path, index=False)
     print(f"Saved {len(df)} rows to {csv_path}")
     return df
@@ -162,4 +164,4 @@ if __name__ == "__main__":
     print(f"Loaded {len(valid_muns)} Legal Amazon municipalities.")
     download_core_panel(valid_muns)
     download_all_crops_key_years(valid_muns)
-    download_conab_municipalities_pam()
+    download_core_production_key_years(valid_muns)
