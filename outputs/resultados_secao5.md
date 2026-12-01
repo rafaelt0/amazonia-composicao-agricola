@@ -10,7 +10,7 @@
 Todos os critérios da Seção 3 da entrega parcial foram reproduzidos exatamente a partir das bases oficiais:
 
 - **Universo:** 772 municípios da lista oficial da Amazônia Legal de 2022 (IBGE), classificados conforme o relatório do Instituto Escolhas (2026) em **138 municípios metropolitanos** (15 recortes, incluindo a Região Geográfica Imediata de Rio Branco) e **634 demais municípios**.
-- **Lacunas na PAM (SIDRA 5457, 2000–2024):** exatamente **128 de 19.300 municípios-ano** apresentam indisponibilidade tanto na área total quanto nas 11 culturas selecionadas (9 de $F$ + soja e milho).
+- **Lacunas na PAM (SIDRA 5457, 2000–2024):** exatamente **128 de 19.300 municípios-ano** apresentam indisponibilidade tanto na área total quanto nas 10 culturas selecionadas (9 de $F$ + soja).
 - **Amostra principal (25 anos completos):** **746 municípios** (**133 metropolitanos** e **613 demais**; exclui 26 municípios, sendo 5 metropolitanos).
 - **Amostra de robustez (observados em 2000, 2017 e 2024):** **754 municípios** (**136 metropolitanos** e **618 demais**; recupera 8 dos 26 excluídos: Ananindeua, Belém e Benevides nos metropolitanos; Santo Antônio do Içá, Afuá, Chaves, São Félix do Tocantins e Gaúcha do Norte nos demais).
 - **MapBiomas (Coleção 10.1):** **746 de 746** municípios da amostra principal pareados integralmente, somando todos os biomas por município (territórios municipais inteiros).
@@ -25,15 +25,15 @@ Tabela completa: [`outputs/tables/tabela1_areas_F_G_s.csv`](tables/tabela1_areas
 
 | Grupo | Ano | $F$ (ha) | $G$ (ha) | Total PAM (ha) | $s = F/(F+G)$ | $F/\text{Total PAM}$ | Excluídas (série 2000, ha) | % de $F$ | Açaí (ha) | % de $F$ |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Metropolitanos** ($n=133$) | 2000 | 305.919 | 245.655 | 637.982 | 55,46% | 47,95% | 7.456 | 2,44% | — | — |
-| **Metropolitanos** ($n=133$) | 2017 | 299.956 | 1.259.580 | 1.714.419 | 19,23% | 17,50% | 9.284 | 3,10% | 13.722 | 4,57% |
-| **Metropolitanos** ($n=133$) | 2024 | 275.177 | 2.126.748 | 2.581.033 | 11,46% | 10,66% | 6.620 | 2,41% | 21.650 | 7,87% |
-| **Demais municípios** ($n=613$) | 2000 | 2.481.329 | 4.406.721 | 7.833.890 | 36,02% | 31,67% | 41.565 | 1,68% | — | — |
-| **Demais municípios** ($n=613$) | 2017 | 1.364.887 | 15.001.414 | 18.010.984 | 8,34% | 7,58% | 37.392 | 2,74% | 179.976 | 13,19% |
-| **Demais municípios** ($n=613$) | 2024 | 1.044.645 | 21.780.427 | 25.365.557 | 4,58% | 4,12% | 32.428 | 3,10% | 241.129 | 23,08% |
-| **Amazônia Legal** ($n=746$) | 2000 | 2.787.248 | 4.652.376 | 8.471.872 | 37,46% | 32,90% | 49.021 | 1,76% | — | — |
-| **Amazônia Legal** ($n=746$) | 2017 | 1.664.843 | 16.260.994 | 19.725.403 | 9,29% | 8,44% | 46.676 | 2,80% | 193.698 | 11,63% |
-| **Amazônia Legal** ($n=746$) | 2024 | 1.319.822 | 23.907.175 | 27.946.590 | 5,23% | 4,72% | 39.048 | 2,96% | 262.779 | 19,91% |
+| **Metropolitanos** ($n=133$) | 2000 | 305.919 | 128.662 | 637.982 | 70,39% | 47,95% | 7.456 | 2,44% | — | — |
+| **Metropolitanos** ($n=133$) | 2017 | 299.956 | 942.980 | 1.714.419 | 24,13% | 17,50% | 9.284 | 3,10% | 13.722 | 4,57% |
+| **Metropolitanos** ($n=133$) | 2024 | 275.177 | 1.590.908 | 2.581.033 | 14,75% | 10,66% | 6.620 | 2,41% | 21.650 | 7,87% |
+| **Demais municípios** ($n=613$) | 2000 | 2.481.329 | 3.020.745 | 7.833.890 | 45,10% | 31,67% | 41.565 | 1,68% | — | — |
+| **Demais municípios** ($n=613$) | 2017 | 1.364.887 | 9.774.072 | 18.010.984 | 12,25% | 7,58% | 37.392 | 2,74% | 179.976 | 13,19% |
+| **Demais municípios** ($n=613$) | 2024 | 1.044.645 | 14.119.955 | 25.365.557 | 6,89% | 4,12% | 32.428 | 3,10% | 241.129 | 23,08% |
+| **Amazônia Legal** ($n=746$) | 2000 | 2.787.248 | 3.149.407 | 8.471.872 | 46,95% | 32,90% | 49.021 | 1,76% | — | — |
+| **Amazônia Legal** ($n=746$) | 2017 | 1.664.843 | 10.717.052 | 19.725.403 | 13,45% | 8,44% | 46.676 | 2,80% | 193.698 | 11,63% |
+| **Amazônia Legal** ($n=746$) | 2024 | 1.319.822 | 15.710.863 | 27.946.590 | 7,75% | 4,72% | 39.048 | 2,96% | 262.779 | 19,91% |
 
 - **Composição de $F$ em 2024:** mandioca e arroz concentram **69,4%** de $F$ nos municípios metropolitanos (191.057 ha) e **65,1%** nos demais municípios (679.898 ha).
 - **Culturas alimentares excluídas com série desde 2000** (coco-da-baía, limão, maracujá, castanha de caju, amendoim, tomate, goiaba, palmito, manga, fava, tangerina, melão, abacate, uva, cebola, batata-inglesa, maçã e figo): permanecem pequenas em relação a $F$ (2,4% a 3,1% nos metropolitanos; 1,7% a 3,1% nos demais) e **recuaram** em área agregada nas duas janelas. Em particular, as excluídas que cresceram nos metropolitanos em 2017–2024 (limão, tomate, melão e uva) somam apenas 2.118 ha em 2024 (**0,77%** de $F$), confirmando que sua exclusão altera muito pouco $s$.
@@ -46,32 +46,32 @@ Tabela completa: [`outputs/tables/tabela1_areas_F_G_s.csv`](tables/tabela1_areas
 Tabela completa: [`outputs/tables/tabela2_shapley_decomposicoes.csv`](tables/tabela2_shapley_decomposicoes.csv).  
 Gráfico: [`outputs/figures/fig1_shapley_decomposicao.png`](figures/fig1_shapley_decomposicao.png).
 
-### Especificação principal ($n = 746$, denominador $F + G$)
+### Especificação principal ($n = 746$, denominador $F + G$, com $G =$ soja)
 
 | Grupo | Janela | $s_0$ (%) | $s_1$ (%) | $\Delta s$ (p.p.) | $C_F$ (p.p.) | Faixa $C_F$ (p.p.) | $C_G$ (p.p.) | Faixa $C_G$ (p.p.) | $C_G / \Delta s$ (%) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Metropolitanos** ($n=133$) | 2000–2024 | 55,46 | 11,46 | **-44,01** | **-1,87** | [-2,63 ; -1,12] | **-42,13** | [-42,89 ; -41,38] | **95,7%** |
-| **Metropolitanos** ($n=133$) | 2017–2024 | 19,23 | 11,46 | **-7,78** | **-1,10** | [-1,30 ; -0,90] | **-6,67** | [-6,87 ; -6,47] | **85,8%** |
-| **Demais municípios** ($n=613$) | 2000–2024 | 36,02 | 4,58 | **-31,45** | **-11,26** | [-16,86 ; -5,65] | **-20,19** | [-25,80 ; -14,59] | **64,2%** |
-| **Demais municípios** ($n=613$) | 2017–2024 | 8,34 | 4,58 | **-3,76** | **-1,57** | [-1,83 ; -1,32] | **-2,19** | [-2,44 ; -1,93] | **58,1%** |
+| **Metropolitanos** ($n=133$) | 2000–2024 | 70,39 | 14,75 | **-55,65** | **-1,82** | [-2,25 ; -1,38] | **-53,83** | [-54,27 ; -53,39] | **96,7%** |
+| **Metropolitanos** ($n=133$) | 2017–2024 | 24,13 | 14,75 | **-9,39** | **-1,33** | [-1,54 ; -1,12] | **-8,06** | [-8,27 ; -7,84] | **85,8%** |
+| **Demais municípios** ($n=613$) | 2000–2024 | 45,10 | 6,89 | **-38,21** | **-13,73** | [-19,40 ; -8,06] | **-24,48** | [-30,15 ; -18,81] | **64,1%** |
+| **Demais municípios** ($n=613$) | 2017–2024 | 12,25 | 6,89 | **-5,36** | **-2,26** | [-2,60 ; -1,93] | **-3,10** | [-3,44 ; -2,77] | **57,8%** |
 
 ### Testes de robustez
 
 | Teste | Grupo | Janela | $\Delta s$ (p.p.) | $C_F$ (p.p.) | $C_G$ ou $C_O$ (p.p.) | Parcela $C_G/\Delta s$ ou $C_O/\Delta s$ |
 |---|---|---|---:|---:|---:|---:|
-| **Amostra 754** ($F + G$) | Metropolitanos ($n=136$) | 2000–2024 | -44,04 | -1,90 | -42,14 | **95,7%** |
-| **Amostra 754** ($F + G$) | Metropolitanos ($n=136$) | 2017–2024 | -7,78 | -1,11 | -6,68 | **85,7%** |
-| **Amostra 754** ($F + G$) | Demais ($n=618$) | 2000–2024 | -31,53 | -11,26 | -20,27 | **64,3%** |
-| **Amostra 754** ($F + G$) | Demais ($n=618$) | 2017–2024 | -3,73 | -1,58 | -2,16 | **57,8%** |
+| **Amostra 754** ($F + G$) | Metropolitanos ($n=136$) | 2000–2024 | -55,67 | -1,84 | -53,84 | **96,7%** |
+| **Amostra 754** ($F + G$) | Metropolitanos ($n=136$) | 2017–2024 | -9,40 | -1,34 | -8,06 | **85,8%** |
+| **Amostra 754** ($F + G$) | Demais ($n=618$) | 2000–2024 | -38,31 | -13,73 | -24,58 | **64,2%** |
+| **Amostra 754** ($F + G$) | Demais ($n=618$) | 2017–2024 | -5,29 | -2,26 | -3,03 | **57,3%** |
 | **Denominador $O = \text{Total PAM} - F$** ($n=746$) | Metropolitanos ($n=133$) | 2000–2024 | -37,29 | -1,84 | -35,45 | **95,1%** |
 | **Denominador $O = \text{Total PAM} - F$** ($n=746$) | Metropolitanos ($n=133$) | 2017–2024 | -6,83 | -1,03 | -5,80 | **84,9%** |
 | **Denominador $O = \text{Total PAM} - F$** ($n=746$) | Demais ($n=613$) | 2000–2024 | -27,56 | -10,24 | -17,31 | **62,8%** |
 | **Denominador $O = \text{Total PAM} - F$** ($n=746$) | Demais ($n=613$) | 2017–2024 | -3,46 | -1,43 | -2,03 | **58,5%** |
 
 **Leitura principal:**
-- Nos **municípios metropolitanos**, a queda da participação alimentar é dominada quase inteiramente pelo **efeito denominador** ($C_G$ responde por **95,7%** em 2000–2024 e **85,8%** em 2017–2024). A área absoluta de $F$ recuou relativamente pouco (-10,0% em 2000–2024 e -8,3% em 2017–2024), enquanto $G$ saltou +765,7% (2000–2024) e +68,8% (2017–2024).
-- Nos **demais municípios**, ambos os mecanismos têm peso relevante: embora $C_G$ siga majoritário (**64,2%** em 2000–2024 e **58,1%** em 2017–2024), há forte **retração absoluta** de $F$ (-57,9% em 2000–2024, impulsionada pela queda do arroz de 1,53 milhão para 290 mil ha; e -23,5% em 2017–2024), fazendo $C_F$ responder por **35,8%** a **41,9%** da queda de $s$.
-- Ambos os testes de robustez (amostra de 754 municípios e denominador amplo $O$) preservam integralmente os sinais, as ordens de grandeza e as parcelas relativas. Recorda-se a ressalva metodológica da Seção 3: parte de $C_G$ (e de $C_O$) reflete dupla contagem do milho de segunda safra sobre a mesma superfície física da soja.
+- Nos **municípios metropolitanos**, a queda da participação alimentar é dominada quase inteiramente pelo **efeito denominador** ($C_G$ responde por **96,7%** em 2000–2024 e **85,8%** em 2017–2024). A área absoluta de $F$ recuou relativamente pouco (-10,0% em 2000–2024 e -8,3% em 2017–2024), enquanto $G$ (soja) saltou +1.136,5% (2000–2024) e +68,7% (2017–2024).
+- Nos **demais municípios**, ambos os mecanismos têm peso relevante: embora $C_G$ siga majoritário (**64,1%** em 2000–2024 e **57,8%** em 2017–2024), há forte **retração absoluta** de $F$ (-57,9% em 2000–2024, impulsionada pela queda do arroz de 1,53 milhão para 290 mil ha; e -23,5% em 2017–2024), fazendo $C_F$ responder por **35,9%** a **42,2%** da queda de $s$.
+- Ambos os testes de robustez (amostra de 754 municípios e denominador amplo $O$) preservam integralmente os sinais, as ordens de grandeza e as parcelas relativas. Restringir $G$ à soja evita a dupla contagem do milho de segunda safra na especificação principal; já no teste com $O = \text{Total PAM} - F$, parte de $C_O$ continua sujeita à dupla contagem de cultivos sucessivos (como o milho safrinha).
 
 ---
 
@@ -136,6 +136,6 @@ Gráfico: [`outputs/figures/fig3_custos_receitas_conab_pam.png`](figures/fig3_cu
 
 ## 6. Síntese à luz da Fundamentação Econômica (Seção 2)
 
-1. **Renda da terra (von Thünen) e assimetria de custos/escala:** Os resultados são coerentes com um quadro em que soja e milho oferecem renda líquida positiva e estável sob sistemas mecanizados de alta escala (em Balsas, $R_i$ permanece entre +R$ 1.651 e +R$ 1.900/ha sob ambas as produtividades, com margem de 26%–29% acima da produtividade de equilíbrio). Já na mandioca familiar de baixa tecnologia em Santa Luzia, o custo não fundiário imputado ($c_i = \text{R\$ } 11.052/\text{ha}$, fortemente intensivo em mão de obra) exige 9.939 kg/ha para empatar — acima da produtividade observada na PAM (8.000 kg/ha), resultando em renda implícita negativa (-R$ 2.156/ha), embora altamente positiva sob o rendimento técnico do orçamento Conab (14.850 kg/ha). Como os sistemas diferem em escala e tecnologia, a comparação ilustra ordens de grandeza e não isola o efeito puro da cultura.
-2. **Aglomeração e contraste metropolitano vs. demais municípios:** A análise separada revela dois padrões distintos. Nos municípios metropolitanos, a perda de participação alimentar decorre quase integralmente da expansão acelerada de $G$ (86%–96% em Shapley), enquanto a área de $F$ recua modestamente em termos líquidos — compatível com a preservação parcial de culturas voltadas ao abastecimento urbano próximo, ainda que com intensa realocação entre municípios. Nos demais municípios, a queda relativa combina expansão de grãos (58%–64%) com forte retração absoluta de $F$ (36%–42%, liderada pelo arroz).
+1. **Renda da terra (von Thünen) e assimetria de custos/escala:** Os resultados são coerentes com um quadro em que a soja oferece renda líquida positiva e estável sob sistemas mecanizados de alta escala (em Balsas, $R_i$ permanece entre +R$ 1.651 e +R$ 1.900/ha sob ambas as produtividades, com margem de 26%–29% acima da produtividade de equilíbrio). Já na mandioca familiar de baixa tecnologia em Santa Luzia, o custo não fundiário imputado ($c_i = \text{R\$ } 11.052/\text{ha}$, fortemente intensivo em mão de obra) exige 9.939 kg/ha para empatar — acima da produtividade observada na PAM (8.000 kg/ha), resultando em renda implícita negativa (-R$ 2.156/ha), embora altamente positiva sob o rendimento técnico do orçamento Conab (14.850 kg/ha). Como os sistemas diferem em escala e tecnologia, a comparação ilustra ordens de grandeza e não isola o efeito puro da cultura.
+2. **Aglomeração e contraste metropolitano vs. demais municípios:** A análise separada revela dois padrões distintos. Nos municípios metropolitanos, a perda de participação alimentar decorre quase integralmente da expansão acelerada de $G$ (86%–97% em Shapley), enquanto a área de $F$ recua modestamente em termos líquidos — compatível com a preservação parcial de culturas voltadas ao abastecimento urbano próximo, ainda que com intensa realocação entre municípios. Nos demais municípios, a queda relativa combina expansão da soja (58%–64%) com forte retração absoluta de $F$ (36%–42%, liderada pelo arroz).
 3. **Externalidades e cobertura da terra:** A perda contínua de vegetação nativa (ainda que em ritmo proporcional menor em 2017–2024 do que em 2000–2024, contexto posterior à Moratória da Soja, à Resolução CMN 3.545/2008 e ao Código Florestal de 2012) ocorre tanto em municípios com retração quanto com expansão alimentar, acompanhada por aumento de pastagem e soja mapeada. Os dados descrevem coexistência territorial sem permitir atribuir causalmente o desmatamento a uma cultura específica ou quantificar $\Delta D$.

@@ -17,7 +17,7 @@ PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 # 9 Legal Amazon states (UF codes)
 LEGAL_AMAZON_UFS = [11, 12, 13, 14, 15, 16, 17, 21, 51]
 
-# Core 12 categories: Total + 9 food crops (F) + 2 grain crops (G)
+# Core 11 categories: Total + 9 food crops (F) + 1 grain crop (G: Soja)
 CORE_CROPS = {
     "0": "Total",
     "40102": "Arroz (em casca)",
@@ -30,7 +30,6 @@ CORE_CROPS = {
     "40151": "Laranja",
     "40261": "Mamão",
     "40124": "Soja (em grão)",
-    "40122": "Milho (em grão)",
 }
 
 BASE_URL = "https://servicodados.ibge.gov.br/api/v3/agregados/5457"
