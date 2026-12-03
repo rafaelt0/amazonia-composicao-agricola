@@ -1,0 +1,431 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{mathpazo}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{graphicx}
+\usepackage{flafter}
+\usepackage{titlesec}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\def\UrlBreaks{\do\/\do-\do_\do.\do?}
+\urlstyle{same}
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.75}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.75}
+
+\setstretch{1.15}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.25em}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.3em}{0.55em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.4em}
+
+\newcommand{\tabnote}[1]{\vspace{0.35em}\begin{minipage}{\linewidth}\footnotesize\setstretch{1.05}\textit{Nota:} #1\end{minipage}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Mudança na composição agrícola e cobertura da terra\\[0.25em]
+  na Amazônia Legal (2000--2024)\par}
+  \vspace{1.0em}
+  {\normalsize
+  Rafael Eiki Teruya, N.\textsuperscript{o} USP 14604204\\[0.15em]
+  EAE1317, Economia do Meio Ambiente, FEA/USP\\[0.15em]
+  Prof.\ Danilo Igliori\\[0.55em]
+  Entrega final\par}
+\end{center}
+\vspace{0.6em}
+
+\section{Introdução}
+
+O avanço da soja na Amazônia Legal reacendeu o debate sobre a trajetória das culturas alimentares voltadas ao abastecimento regional. A questão ganha peso ao redor das cidades amazônicas, que concentram 44\% dos 28,3 milhões de habitantes da região em 138 municípios distribuídos por 15 recortes metropolitanos, sob cadeias longas de transporte, entraves logísticos e alguns dos maiores índices de insegurança alimentar do país (Instituto Escolhas 2026). Para avaliar como a produção agrícola próxima aos centros urbanos sustenta o abastecimento local, o Instituto Escolhas publicou o relatório \textit{Muita soja e pouca mandioca}. Entre 2017 e 2024, o estudo registra crescimento de 71\% na área plantada de soja e queda de 28\% na de mandioca, o que deixou as duas culturas com cerca de 62\% e 3\% da área agrícola metropolitana em 2024. No diagnóstico do relatório, esse contraste sinaliza a perda de espaço dos alimentos regionais diante da expansão de commodities no entorno metropolitano.
+
+Esses números, porém, não bastam para distinguir retração alimentar de expansão de outras lavouras. A queda na participação de uma cultura pode resultar da perda absoluta de área plantada ou do avanço mais rápido de outros cultivos, que comprime a fatia relativa mesmo com a área alimentar estável ou em alta. Médias regionais também somam municípios em recuo e em expansão, e menos hectares plantados não implicam menor oferta física quando a produtividade sobe. Este trabalho parte desse diagnóstico para examinar esses mecanismos ao ampliar o horizonte para 2000--2024, incluir os demais municípios da Amazônia Legal e cruzar a composição agrícola com dados de cobertura da terra.
+
+A questão central do estudo é: \textit{em que medida a queda na participação alimentar na Amazônia Legal resultou da retração das culturas alimentares ou da expansão da soja?} A participação alimentar ($s$) mede a fração da área de nove culturas alimentares ($F$, detalhadas na Seção~2) na soma com a soja ($G$), analisada separadamente para municípios metropolitanos e demais municípios em 2000--2024 e 2017--2024. Em uma abordagem empírica e descritiva, o estudo combina a Produção Agrícola Municipal (PAM/IBGE) com a Coleção~10.1 do MapBiomas em um painel balanceado de 746 municípios e aplica a decomposição exata de Shapley de Shorrocks (2013) para repartir a variação de $s$ entre $F$ e $G$. A análise examina ainda a produção física em toneladas, o peso do arroz de fronteira, a distribuição municipal de perdas e ganhos, as variações de vegetação nativa, pastagem e soja mapeada e as diferenças entre os biomas Amazônia e Cerrado.
+
+Uma fotografia curta e restrita a participações de área tende a misturar fenômenos distintos no debate sobre sistemas alimentares e uso da terra na Amazônia Legal. Quando a leitura se apoia apenas na fatia da área agrícola, a compressão aritmética provocada pelo avanço da soja confunde-se com uma queda efetiva na oferta local de alimentos e distorce prioridades de política pública. Decompor essa variação e confrontá-la com a produção física em toneladas desfaz a ambiguidade. Com a série recuada até 2000, o período recente (2017--2024) ganha perspectiva diante de processos estruturais mais longos, como o declínio do arroz pioneiro e o marco regulatório pós-2006. A cobertura dos demais municípios da Amazônia Legal e a abertura de perdas e ganhos no nível municipal também evitam tratar áreas metropolitanas estaduais, que reúnem polos florestais sem soja e fronteiras consolidadas de grãos no Cerrado, como uma dinâmica uniforme. Por fim, o cruzamento com os estoques físicos do MapBiomas e a distinção entre Amazônia e Cerrado conectam a composição das lavouras à conversão de pastagens e vegetação nativa e localizam onde a pressão ambiental e as lacunas regulatórias se concentram. Os resultados antecipam que a queda de $s$ nos recortes metropolitanos decorre quase integralmente da expansão da soja, enquanto no interior reflete também o declínio do arroz pioneiro. As seções seguintes apresentam a fundamentação econômica, os dados, o método, os resultados e as considerações finais.
+
+\section{Fundamentação econômica}
+
+Três referências da economia agrícola e ambiental orientam a análise: as margens de ajuste do uso da terra, a heterogeneidade espacial da fronteira e a assimetria regulatória entre biomas. Para acompanhar esses mecanismos nos indicadores do estudo, três símbolos resumem a composição agrícola:
+\begin{itemize}
+\setlength{\itemsep}{0.12em}\setlength{\parsep}{0pt}\setlength{\topsep}{0.3em}
+  \item $\boldsymbol{F}$\textbf{:} área plantada das nove culturas alimentares de consumo direto (arroz, feijão, mandioca, batata-doce, banana, abacaxi, melancia, laranja e mamão);
+  \item $\boldsymbol{G}$\textbf{:} área plantada de soja;
+  \item $\boldsymbol{s = F/(F + G)}$\textbf{:} participação alimentar na soma das duas áreas.
+\end{itemize}
+
+Quando a rentabilidade esperada da soja sobe em relação às lavouras alimentares tradicionais, a área plantada se ajusta por três margens que deixam rastros distintos nas estatísticas agrícolas e nos mapas de satélite. Quando o ajuste se dá por substituição direta, a soja toma áreas antes dedicadas a culturas alimentares, reduzindo $s$ pela queda de $F$ e pelo avanço de $G$ ao mesmo tempo. Já na margem extensiva, o grão avança sobre pastagens consolidadas ou vegetação nativa recém-convertida e $G$ cresce sem queda equivalente de $F$, de modo que o denominador domina o recuo de $s$. O ajuste intensivo, por sua vez, ocorre pelo plantio em segunda safra na mesma parcela física, a exemplo do milho safrinha após a soja, o que eleva a área plantada registrada pela PAM sem ampliar na mesma proporção a superfície ocupada. Essa distinção justifica adotar $G$ como a área de soja no denominador principal para evitar a dupla contagem da safrinha e cruzar a PAM com os estoques físicos do MapBiomas.
+
+O uso da terra também responde de forma distinta perto dos centros urbanos e no interior rural. Pela lógica clássica da renda da terra de von Thünen, custos de transporte e perecibilidade favorecem culturas alimentares de consumo regional perto dos mercados urbanos, enquanto commodities exportáveis e a pecuária extensiva deslocam-se para a fronteira. Para a Amazônia brasileira, Igliori (2008) encontra uma relação não linear entre densidade populacional inicial, crescimento agrícola e conversão de terra, na qual efeitos de aglomeração impulsionam a expansão em densidades baixas, perdem força por congestão em densidades altas, e regiões mais afastadas das capitais crescem mais rapidamente na agricultura. Ao distinguir municípios metropolitanos dos demais, a análise capta essa diferença. Perto dos mercados urbanos, a demanda local ajuda a sustentar culturas alimentares perecíveis ou de consumo regional, como mandioca, banana e feijão, mesmo quando a soja avança em sub-regiões específicas. No interior, a trajetória de longo prazo da área alimentar ($F$) mistura-se ao ciclo do arroz de sequeiro, historicamente usado como lavoura pioneira na abertura de fronteira e na reforma inicial de áreas desmatadas antes da consolidação em pastagem ou grãos mecanizados. Isolar o arroz e confrontar área plantada com produção física em toneladas distingue o fim de uma cultura pioneira de uma queda efetiva na oferta de alimentos.
+
+A conversão de vegetação nativa gera ainda externalidades ambientais, como emissões de carbono, perda de biodiversidade e alterações hidrológicas, que ficam fora do cálculo privado quando não são precificadas (Baumol e Oates 1988; Kolstad 2011). Depois de 2006, mudanças institucionais na Amazônia Legal buscaram conter essas externalidades, mas com alcance desigual no território. Firmada em 2006 e depois alinhada à data de corte de julho de 2008, a Moratória da Soja comprometeu compradores a recusar soja de áreas desmatadas no \textit{bioma Amazônia} (Nepstad et al.\ 2014; Gibbs et al.\ 2015). Em paralelo, a Resolução CMN n.\textsuperscript{o}~3.545/2008 condicionou o crédito rural no bioma Amazônia à regularidade ambiental (Banco Central do Brasil 2008), e a Lei n.\textsuperscript{o}~12.651/2012 (Código Florestal) fixou exigências distintas de Reserva Legal para áreas de floresta (80\%) e de cerrado (35\%) na Amazônia Legal (Brancalion et al.\ 2016). A Moratória e a Resolução~3.545, porém, não cobrem o bioma Cerrado, e o avanço de lavouras sobre pastagens pode ainda empurrar a pecuária e o desmatamento para outras frentes por mudança indireta do uso da terra (Arima et al.\ 2011; Richards et al.\ 2014). Por isso, espera-se que a perda proporcional de vegetação nativa e a trajetória das pastagens divirjam entre Amazônia e Cerrado, sobretudo em 2017--2024.
+
+\section{Dados}
+
+O universo territorial reúne os 772 municípios da Amazônia Legal na delimitação oficial de 2022 (Instituto Brasileiro de Geografia e Estatística 2022). Desse total, 138 compõem os 15 recortes metropolitanos do relatório do Instituto Escolhas (2026), formados por 14 regiões metropolitanas e pela Região Geográfica Imediata de Rio Branco no Acre, adotada como equivalente estatístico por ausência de RM oficial no estado. Os registros agrícolas provêm da Produção Agrícola Municipal (PAM/IBGE), levantamento anual de abrangência nacional compilado junto a informantes municipais e órgãos locais de assistência técnica para as lavouras temporárias e permanentes (Instituto Brasileiro de Geografia e Estatística 2026). Da tabela 5457 do SIDRA/IBGE, extraem-se a variável 8331, com a área plantada ou destinada à colheita de todas as lavouras entre 2000 e 2024, e a variável 214, com a quantidade produzida em toneladas das culturas principais em 2000, 2017 e 2024. Em 128 dos 19.300 municípios-ano (36 deles anteriores à instalação administrativa do município), faltam registros tanto para a área total quanto para as dez culturas centrais, e essas observações permanecem como ausentes para evitar variações artificiais.
+
+A amostra principal reúne $n = 746$ municípios observados nos 25 anos consecutivos, sendo 133 metropolitanos e 613 demais municípios, e exclui 26 municípios com lacunas na série, cinco deles metropolitanos. Um primeiro teste de robustez amplia a amostra para $n = 754$ municípios com dados em 2000, 2017 e 2024, recuperando três metropolitanos e cinco não metropolitanos.\footnote{Os cinco municípios metropolitanos excluídos da amostra principal são Ananindeua, Belém, Benevides, Marituba e Mojuí dos Campos. A amostra de robustez ($n = 754$) recupera os três primeiros e cinco municípios do interior (Santo Antônio do Içá, Afuá, Chaves, São Félix do Tocantins e Gaúcha do Norte), mas mantém fora Marituba e Mojuí dos Campos, este último com cerca de 60 mil~ha de soja em 2024 e sem registro em 2000.}
+
+Operacionalmente, a cesta alimentar $F$ reúne as nove culturas de consumo direto listadas na Seção~2, seguindo o critério do relatório do Instituto Escolhas. O milho, embora relevante na área plantada regional, fica fora de $F$ por ser tratado nesse critério majoritariamente como commodity de segunda safra e ração, de modo que $s$ mede a participação dessa cesta selecionada no binômio com a soja, e não o conjunto de toda a produção alimentar. Além das 18 demais culturas alimentares com série contínua desde 2000 na PAM e do açaí em 2017 e 2024, acompanhados à parte, dois indicadores adicionais entram nos testes de sensibilidade e robustez:
+\begin{itemize}
+\setlength{\itemsep}{0.12em}\setlength{\parsep}{0pt}\setlength{\topsep}{0.3em}
+  \item $\boldsymbol{F_{\text{\textbf{sem arroz}}} = F - \text{\textbf{Arroz}}}$\textbf{:} área alimentar sem o arroz, para isolar o efeito da cultura pioneira;
+  \item $\boldsymbol{O = \text{\textbf{Total PAM}} - F}$\textbf{:} denominador amplo que reúne todas as lavouras fora de $F$, inclusive a soja, de modo que $F/(F + O)$ equivale a $F/\text{Total PAM}$.
+\end{itemize}
+
+Os dados de cobertura da terra vêm da Coleção~10.1 do MapBiomas, iniciativa colaborativa que mapeia anualmente a superfície do país a partir da classificação de imagens de satélite Landsat, medindo estoques físicos sem dupla contagem de safras sucessivas (Projeto MapBiomas 2026). A base foi pareada com os 746 municípios da amostra principal em seus territórios inteiros. Vegetação nativa soma as formações florestais e não florestais naturais vegetadas;\footnote{Classes 3, 4, 5, 6, 49, 11, 12, 13, 32 e 50 da legenda da Coleção~10.1 do MapBiomas.} pastagem corresponde à classe 15; e soja mapeada, à classe 39, que registra a monocultura de primeira safra. Os limites oficiais de bioma usados pelo MapBiomas são estáticos ao longo da série e permitem classificar cada município pelo bioma predominante em sua área total. Na amostra principal, 484 municípios pertencem ao bioma Amazônia, dos quais 62 são metropolitanos e 422 demais; 258 ao Cerrado, com 68 metropolitanos e 190 demais; e 4 ao Pantanal, todos em Mato Grosso, sendo 3 metropolitanos e 1 dos demais.
+
+\section{Método e limitações}
+
+Para repartir a variação temporal da participação alimentar $h(F, G) = F/(F + G)$ entre a mudança na área alimentar e a mudança na área de soja, o estudo adota a decomposição de Shapley sistematizada por Shorrocks (2013). Originalmente formulado na teoria dos jogos cooperativos para dividir o ganho conjunto de uma coalizão conforme a contribuição marginal média de cada participante, o valor de Shapley foi generalizado por Shorrocks (2013) para decomposições distributivas e estatísticas em economia. O método é particularmente adequado a este contexto por duas razões. Como $h$ é não linear e as áreas de $F$ e $G$ sofrem variações grandes ao longo de 24 anos, aproximações lineares deixariam um resíduo de interação elevado, enquanto decomposições sequenciais dependeriam arbitrariamente da ordem em que cada variável é atualizada. A regra de Shapley elimina essas duas limitações ao produzir uma partição exata, sem resíduo, e simétrica entre os dois fatores, atribuindo a cada componente a média de seus efeitos marginais nas duas ordens possíveis de atualização:
+\begin{align}
+  C_F &= \tfrac{1}{2}\left[h(F_1, G_0) - h(F_0, G_0) + h(F_1, G_1) - h(F_0, G_1)\right], \label{eq:cf} \\
+  C_G &= \tfrac{1}{2}\left[h(F_0, G_1) - h(F_0, G_0) + h(F_1, G_1) - h(F_1, G_0)\right], \label{eq:cg}
+\end{align}
+em que os termos da decomposição representam:
+\begin{itemize}
+\setlength{\itemsep}{0.12em}\setlength{\parsep}{0pt}\setlength{\topsep}{0.3em}
+  \item $\boldsymbol{h(F, G) = F/(F + G)}$\textbf{:} função não linear da participação alimentar;
+  \item \textbf{Subscritos $\boldsymbol{0}$ e $\boldsymbol{1}$:} ano inicial e ano final da janela analisada ($F_0, G_0$ e $F_1, G_1$);
+  \item $\boldsymbol{C_F}$ \textbf{e} $\boldsymbol{C_G}$\textbf{:} contribuições da variação da área alimentar e da soja para a mudança em $s$;
+  \item $\boldsymbol{\Delta s = C_F + C_G}$\textbf{:} variação total da participação alimentar no período;
+  \item $\boldsymbol{C_G / \Delta s}$\textbf{:} parcela relativa atribuída à soja (ou $C_O / \Delta s$, no Painel~C com denominador amplo $O$), reportada quando os dois componentes têm o mesmo sinal.
+\end{itemize}
+
+A decomposição é calculada sobre as áreas agregadas de cada grupo territorial (metropolitanos, demais municípios e biomas), o que pondera implicitamente cada município por sua área no binômio $F + G$. Reportam-se também os resultados obtidos em cada uma das duas ordens de atualização.
+
+Além da área, o estudo acompanha a produção física em toneladas e o rendimento implícito, medido em toneladas por hectare plantado ou destinado à colheita, das principais culturas de $F$ e da soja. Para examinar a dimensão espacial, cada município $m$ da amostra de 746 municípios é classificado em retração ($\Delta F_m < 0$), expansão ($\Delta F_m > 0$) ou estabilidade ($\Delta F_m = 0$) segundo o indicador municipal:
+\begin{itemize}
+\setlength{\itemsep}{0.12em}\setlength{\parsep}{0pt}\setlength{\topsep}{0.3em}
+  \item $\boldsymbol{\Delta F_m = F_{m1} - F_{m0}}$\textbf{:} variação da área alimentar no município $m$ entre o ano inicial ($0$) e o final ($1$).
+\end{itemize}
+Perdas e ganhos brutos são somados separadamente para comparar as variações absolutas e proporcionais dos estoques agregados de vegetação nativa, pastagem e soja mapeada, e o mesmo cruzamento é aplicado por bioma predominante entre Amazônia e Cerrado.
+
+Cinco limitações restringem a interpretação dos resultados:
+\begin{itemize}
+\setlength{\itemsep}{0.22em}\setlength{\parsep}{0pt}
+  \item \textbf{Escopo descritivo:} a decomposição de Shapley e a classificação \textit{ex post} por $\Delta F_m$ não identificam causalidade. As faixas entre as duas ordens refletem apenas a sensibilidade à ordem aritmética de atribuição, sem equivalência a intervalos de confiança; os estados intermediários como $(F_1, G_0)$ não configuram contrafactuais; e os cruzamentos com o MapBiomas mostram simultaneidade territorial sem captar transições pixel a pixel nem deslocamentos indiretos entre municípios. Por isso, as margens da Seção~2 são interpretações compatíveis com os agregados, e o contraste entre biomas também reflete condições agroecológicas, infraestrutura, preço da terra e estoque prévio de vegetação, sem isolar causalmente o efeito regulatório.
+  \item \textbf{Municípios de ecótono:} classificar cada município pelo bioma predominante aproxima a divisão regulatória, mas em áreas de transição Amazônia--Cerrado a Moratória da Soja e os percentuais de Reserva Legal incidem sobre o polígono do bioma, e não sobre a classificação municipal predominante.
+  \item \textbf{Definição de área na PAM:} a pesquisa registra área plantada ou destinada à colheita, caso de culturas de ciclo longo como mandioca, abacaxi e açaí. Restringir $G$ à soja evita a dupla contagem do milho de segunda safra na especificação principal, mas cultivos sucessivos continuam presentes na área total da PAM e no denominador amplo $O$.
+  \item \textbf{Série histórica de culturas específicas:} o açaí ficou fora de $F$ por não ter série em 2000, de modo que sua expansão recente, entre 2017 e 2024, é reportada à parte. Para a banana, a mudança da unidade de medida da PAM em 2001, de mil cachos para toneladas, limita a comparação de produção física a 2017--2024.
+  \item \textbf{Compatibilidade entre bases e malha territorial:} a soja mapeada na classe 39 do MapBiomas acompanha de perto a área declarada na PAM até 2017, com diferença de apenas $+0{,}08$~Mha, mas o hiato amplia-se após 2021 até $+3{,}04$~Mha em 2024, quando a PAM registra 15,71 contra 12,68~Mha do satélite. Entre 2017 e 2024, a classe 21, de Mosaico de Usos, saltou $+2{,}29$~Mha, de 1,30 para 3,59~Mha, o que aponta captura parcial da fronteira recente de lavouras em classes mistas e efeitos de borda de filtros temporais no fim da série. A permanência de municípios de origem após emancipações, sem agregação em Áreas Mínimas Comparáveis, e a ausência de ajuste demográfico \textit{per capita} na produção física também delimitam o alcance das comparações.
+\end{itemize}
+
+\section{Resultados}
+
+\subsection{Evolução de \texorpdfstring{$F$, $G$, $s$}{F, G, s}, arroz de fronteira e produção física}
+
+Entre 2000 e 2024, a área plantada total na Amazônia Legal mais que triplicou na amostra principal, alcançando 27,95 milhões de hectares (Tabela~\ref{tab:areas} e Figura~\ref{fig:series}). O avanço da soja, cuja área quase quintuplicou até 15,71 milhões de hectares, combinou-se com a queda pela metade na área das nove culturas alimentares ($-52{,}6\%$) e derrubou a participação alimentar $s$ de 46,95\% para 7,75\%.
+
+\begin{table}[!htbp]
+\centering
+\caption{Evolução das áreas agrícolas ($F$, $G$, Total PAM), participação alimentar ($s$) e culturas alimentares excluídas na amostra principal ($n = 746$)}
+\label{tab:areas}
+\vspace{0.3em}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r r r r r@{}}
+\toprule
+ & & \multicolumn{5}{c}{Especificação principal} & \multicolumn{3}{c}{Controles / excluídas} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-10}
+Grupo & Ano & $F$ & $G$ & Total PAM & $s$ & $F/\text{Total}$ & Excl.\ 2000 & Excl./$F$ & Açaí \\
+ &  & (ha) & (ha) & (ha) & (\%) & (\%) & (ha) & (\%) & (ha) \\
+\midrule
+Metropolitanos & 2000 & 305.919 & 128.662 & 637.982 & \textbf{70,39} & 47,95 & 7.456 & 2,44 & --- \\
+($n = 133$) & 2017 & 299.956 & 942.980 & 1.714.419 & \textbf{24,13} & 17,50 & 9.284 & 3,10 & 13.722 \\
+ & 2024 & 275.177 & 1.590.908 & 2.581.033 & \textbf{14,75} & 10,66 & 6.620 & 2,41 & 21.650 \\
+\addlinespace[0.4em]
+Demais municípios & 2000 & 2.481.329 & 3.020.745 & 7.833.890 & \textbf{45,10} & 31,67 & 41.565 & 1,68 & --- \\
+($n = 613$) & 2017 & 1.364.887 & 9.774.072 & 18.010.984 & \textbf{12,25} & 7,58 & 37.392 & 2,74 & 179.976 \\
+ & 2024 & 1.044.645 & 14.119.955 & 25.365.557 & \textbf{6,89} & 4,12 & 32.428 & 3,10 & 241.129 \\
+\midrule
+\textbf{Amazônia Legal} & 2000 & 2.787.248 & 3.149.407 & 8.471.872 & \textbf{46,95} & 32,90 & 49.021 & 1,76 & --- \\
+($n = 746$) & 2017 & 1.664.843 & 10.717.052 & 19.725.403 & \textbf{13,45} & 8,44 & 46.676 & 2,80 & 193.698 \\
+ & 2024 & 1.319.822 & 15.710.863 & 27.946.590 & \textbf{7,75} & 4,72 & 39.048 & 2,96 & 262.779 \\
+\bottomrule
+\end{tabular*}
+\tabnote{Elaboração própria com dados da PAM/IBGE (SIDRA tabela 5457, 2000--2024). $F/\text{Total} = F/\text{Total PAM}$. ``Excl.\ 2000'' soma 18 culturas alimentares fora de $F$ com série desde 2000 (coco-da-baía, limão, maracujá, castanha de caju, amendoim, tomate, goiaba, palmito, manga, fava, tangerina, melão, abacate, uva, cebola, batata-inglesa, maçã e figo).}
+\end{table}
+
+Os dois grupos territoriais seguiram trajetórias bem distintas na área alimentar. Nos 133 municípios metropolitanos, $F$ mostrou resiliência em 24 anos, com recuo acumulado de 10,0\% puxado pelo arroz (8,3\% entre 2017 e 2024). Feijão e mandioca cresceram no horizonte longo, embora a mandioca tenha recuado após 2017. A queda abrupta da participação alimentar metropolitana, de 70,39\% para 14,75\%, decorreu sobretudo do crescimento de mais de doze vezes da soja no período. No interior, o ajuste combinou os dois lados da fração, pois a soja mais que quadruplicou enquanto a área alimentar encolheu 57,9\%, o que levou $s$ de 45,10\% para 6,89\%.
+
+Retirar o arroz altera substancialmente o diagnóstico sobre a retração alimentar. Nos demais municípios, a queda de 81,0\% na área de arroz explica sozinha 86,1\% da perda líquida de $F$ entre 2000 e 2024. Sem essa cultura pioneira, a cesta das outras oito lavouras ($F_{\text{sem arroz}}$) recuou 20,9\% em 24 anos, pouco mais de um terço da queda do índice completo, com perdas concentradas em mandioca e banana e estabilidade no feijão. Nos municípios metropolitanos, o contraste fica ainda mais nítido, pois $F_{\text{sem arroz}}$ cresceu 30,8\% no horizonte longo e só recuou após 2017, acompanhado pela retração recente da mandioca.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{outputs/figures/fig0_series_temporais.png}
+\caption{Séries anuais (2000--2024) da área plantada de soja ($G$), das nove culturas alimentares ($F$), do recorte sem arroz ($F_{\text{sem arroz}}$) e da participação alimentar ($s = F/(F+G)$) na amostra principal ($n = 746$, PAM/IBGE). As linhas verticais pontilhadas marcam 2008 (alinhamento da Moratória da Soja e Resolução CMN~3.545) e 2017 (início da janela curta).}
+\label{fig:series}
+\end{figure}
+
+As 18 culturas alimentares excluídas com série desde 2000 representam até 3,1\% de $F$ e também perderam área nas duas janelas, de modo que deixá-las fora altera pouco $s$. A exceção relevante é o açaí, cuja área destinada à colheita cresceu 57,8\% nos metropolitanos e 34,0\% no interior entre 2017 e 2024, até atingir no interior o equivalente a 23,1\% de $F$ no último ano.
+
+Perder área plantada, porém, não implica queda proporcional na oferta física (Tabela~\ref{tab:producao}). Nos municípios metropolitanos, ganhos expressivos de produtividade mais do que compensaram a pequena redução de área entre 2000 e 2024 e elevaram a produção em toneladas de mandioca, arroz e feijão. No caso do arroz, o avanço do cultivo irrigado em Lagoa da Confusão ajuda a explicar o salto do rendimento médio para 6,16~t/ha. O ponto de atenção aparece apenas na janela curta (2017--2024), quando arroz, feijão e banana mantiveram a produção metropolitana em alta, mas a oferta de mandioca recuou 25,3\% em linha com a perda de área. No interior, os ganhos de produtividade amorteceram, sem eliminar, a queda física de mandioca e arroz em 24 anos, enquanto a produção de feijão mais que dobrou sobre área estável. Já os recuos pontuais de rendimento da mandioca e da soja no interior após 2017 podem estar associados, em parte, ao choque climático do El Niño de 2023/2024, embora a comparação entre 2017 e 2024 não permita isolar esse evento.
+
+\begin{table}[!htbp]
+\centering
+\caption{Variação da área plantada, produção física (toneladas) e rendimento implícito (t/ha) das principais culturas de $F$ e da soja ($n = 746$)}
+\label{tab:producao}
+\vspace{0.3em}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l rrr rrr rr@{}}
+\toprule
+ & \multicolumn{3}{c}{2000--2024 (\%)} & \multicolumn{3}{c}{2017--2024 (\%)} & \multicolumn{2}{c}{Nível em 2024} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}
+Cultura & Área & Prod.\ (t) & Rend. & Área & Prod.\ (t) & Rend. & Prod.\ (mil t) & Rend.\ (t/ha) \\
+\midrule
+\multicolumn{9}{@{}l}{\textbf{Metropolitanos} ($n = 133$)} \\
+Mandioca & $+10{,}3$ & $+35{,}9$ & $+23{,}2$ & $-28{,}5$ & $-25{,}3$ & $+4{,}6$ & 990,3 & 14,22 \\
+Arroz & $-35{,}5$ & $+55{,}0$ & $+140{,}4$ & $-2{,}2$ & $+2{,}7$ & $+4{,}9$ & 748,1 & 6,16 \\
+Feijão & $+156{,}7$ & $+498{,}0$ & $+132{,}9$ & $+49{,}2$ & $+63{,}3$ & $+9{,}5$ & 60,6 & 1,21 \\
+Banana & $-4{,}7$ & --- & --- & $-11{,}1$ & $+14{,}0$ & $+28{,}3$ & 244,6 & 12,11 \\
+\addlinespace[0.2em]
+\textit{Soja ($G$)} & \textit{$+1.136{,}5$} & \textit{$+1.196{,}0$} & \textit{$+4{,}8$} & \textit{$+68{,}7$} & \textit{$+70{,}3$} & \textit{$+0{,}9$} & \textit{4.988,2} & \textit{3,14} \\
+\addlinespace[0.45em]
+\multicolumn{9}{@{}l}{\textbf{Demais municípios} ($n = 613$)} \\
+Mandioca & $-24{,}7$ & $-12{,}7$ & $+15{,}9$ & $-17{,}3$ & $-20{,}1$ & $-3{,}4$ & 5.463,6 & 14,01 \\
+Arroz & $-81{,}0$ & $-68{,}2$ & $+67{,}4$ & $-32{,}1$ & $-15{,}3$ & $+24{,}7$ & 969,6 & 3,35 \\
+Feijão & $+0{,}3$ & $+124{,}0$ & $+123{,}4$ & $-26{,}5$ & $-14{,}7$ & $+16{,}1$ & 332,5 & 1,33 \\
+Banana & $-52{,}8$ & --- & --- & $-7{,}7$ & $-6{,}1$ & $+1{,}7$ & 775,6 & 11,78 \\
+\addlinespace[0.2em]
+\textit{Soja ($G$)} & \textit{$+367{,}4$} & \textit{$+389{,}3$} & \textit{$+4{,}7$} & \textit{$+44{,}5$} & \textit{$+39{,}5$} & \textit{$-3{,}5$} & \textit{44.043,2} & \textit{3,12} \\
+\bottomrule
+\end{tabular*}
+\tabnote{Elaboração própria com dados da PAM/IBGE (variáveis 8331 e 214). Rendimento implícito: razão entre quantidade produzida (t) e área plantada ou destinada à colheita (ha). Para a banana, a produção em 2000 foi registrada em mil cachos, razão pela qual apenas a janela 2017--2024 (em toneladas) é comparável.}
+\end{table}
+
+\subsection{Decomposição de Shapley, sensibilidade sem arroz e robustez}
+
+A decomposição de Shapley mostra que a queda da participação alimentar nos municípios metropolitanos é quase puramente um efeito denominador (Tabela~\ref{tab:shapley} e Figura~\ref{fig:shapley}). Entre 2000 e 2024, a expansão da soja responde por 96,7\% dos $-55{,}65$~p.p.\ de recuo em $s$, contra apenas 3,3\% atribuídos à retração de $F$, com faixas estreitas entre as duas ordens de atualização. Na janela recente (2017--2024), o mesmo padrão prevalece, com a soja explicando 85,8\% da queda.
+
+\begin{table}[!htbp]
+\centering
+\caption{Decomposição de Shapley da variação da participação alimentar ($\Delta s$), robustez e sensibilidade sem arroz}
+\label{tab:shapley}
+\vspace{0.3em}
+\footnotesize
+\setlength{\tabcolsep}{4.0pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}ll r r r r c r c r@{}}
+\toprule
+Grupo & Janela & $s_0$ & $s_1$ & $\Delta s$ & $C_F$ & Faixa $C_F$ & $C_G$ ou $C_O$ & Faixa $C_G$/$C_O$ & $C_{G,O}/\Delta s$ \\
+ &  & (\%) & (\%) & (p.p.) & (p.p.) & (p.p.) & (p.p.) & (p.p.) & (\%) \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{Painel A --- Especificação principal} ($n = 746$: 133 metro., 613 demais; denominador $F + G$, com $G =$ soja)} \\
+Metropolitanos & 2000--24 & 70,39 & 14,75 & $-55{,}65$ & $-1{,}82$ & $[-2{,}25;\,-1{,}38]$ & $-53{,}83$ & $[-54{,}27;\,-53{,}39]$ & \textbf{96,7} \\
+Metropolitanos & 2017--24 & 24,13 & 14,75 & $-9{,}39$ & $-1{,}33$ & $[-1{,}54;\,-1{,}12]$ & $-8{,}06$ & $[-8{,}27;\,-7{,}84]$ & \textbf{85,8} \\
+\addlinespace[0.15em]
+Demais & 2000--24 & 45,10 & 6,89 & $-38{,}21$ & $-13{,}73$ & $[-19{,}40;\,-8{,}06]$ & $-24{,}48$ & $[-30{,}15;\,-18{,}81]$ & \textbf{64,1} \\
+Demais & 2017--24 & 12,25 & 6,89 & $-5{,}36$ & $-2{,}26$ & $[-2{,}60;\,-1{,}93]$ & $-3{,}10$ & $[-3{,}44;\,-2{,}77]$ & \textbf{57,8} \\
+\addlinespace[0.45em]
+\multicolumn{10}{@{}l}{\textbf{Painel B --- Robustez 1: amostra observada em 2000, 2017 e 2024} ($n = 754$: 136 metro., 618 demais; $F + G$)} \\
+Metropolitanos & 2000--24 & 70,42 & 14,75 & $-55{,}67$ & $-1{,}84$ & $[-2{,}28;\,-1{,}40]$ & $-53{,}84$ & $[-54{,}28;\,-53{,}40]$ & 96,7 \\
+Metropolitanos & 2017--24 & 24,14 & 14,75 & $-9{,}40$ & $-1{,}34$ & $[-1{,}55;\,-1{,}12]$ & $-8{,}06$ & $[-8{,}27;\,-7{,}84]$ & 85,8 \\
+\addlinespace[0.15em]
+Demais & 2000--24 & 45,12 & 6,81 & $-38{,}31$ & $-13{,}73$ & $[-19{,}45;\,-8{,}01]$ & $-24{,}58$ & $[-30{,}30;\,-18{,}86]$ & 64,2 \\
+Demais & 2017--24 & 12,10 & 6,81 & $-5{,}29$ & $-2{,}26$ & $[-2{,}59;\,-1{,}93]$ & $-3{,}03$ & $[-3{,}36;\,-2{,}70]$ & 57,3 \\
+\addlinespace[0.45em]
+\multicolumn{10}{@{}l}{\textbf{Painel C --- Robustez 2: denominador amplo} ($n = 746$: 133 metro., 613 demais; $O = \text{Total PAM} - F$)} \\
+Metropolitanos & 2000--24 & 47,95 & 10,66 & $-37{,}29$ & $-1{,}84$ & $[-2{,}64;\,-1{,}05]$ & $-35{,}45$ & $[-36{,}24;\,-34{,}65]$ & 95,1 \\
+Metropolitanos & 2017--24 & 17,50 & 10,66 & $-6{,}83$ & $-1{,}03$ & $[-1{,}21;\,-0{,}85]$ & $-5{,}80$ & $[-5{,}99;\,-5{,}62]$ & 84,9 \\
+\addlinespace[0.15em]
+Demais & 2000--24 & 31,67 & 4,12 & $-27{,}56$ & $-10{,}24$ & $[-15{,}34;\,-5{,}14]$ & $-17{,}31$ & $[-22{,}42;\,-12{,}21]$ & 62,8 \\
+Demais & 2017--24 & 7,58 & 4,12 & $-3{,}46$ & $-1{,}43$ & $[-1{,}67;\,-1{,}20]$ & $-2{,}03$ & $[-2{,}26;\,-1{,}79]$ & 58,5 \\
+\addlinespace[0.45em]
+\multicolumn{10}{@{}l}{\textbf{Painel D --- Sensibilidade sem arroz} ($n = 746$; $F_{\text{sem arroz}} = F - \text{Arroz}$, denominador $F_{\text{sem arroz}} + G$)} \\
+Metropolitanos & 2000--24 & 47,75 & 8,81 & $-38{,}93$ & $+4{,}31$ & $[+1{,}93;\,+6{,}70]$ & $-43{,}25$ & $[-45{,}63;\,-40{,}87]$ & --- \\
+Metropolitanos & 2017--24 & 15,72 & 8,81 & $-6{,}91$ & $-1{,}42$ & $[-1{,}70;\,-1{,}14]$ & $-5{,}49$ & $[-5{,}76;\,-5{,}21]$ & 79,4 \\
+\addlinespace[0.15em]
+Demais & 2000--24 & 24,02 & 5,07 & $-18{,}94$ & $-2{,}64$ & $[-4{,}02;\,-1{,}26]$ & $-16{,}30$ & $[-17{,}68;\,-14{,}92]$ & 86,1 \\
+Demais & 2017--24 & 8,76 & 5,07 & $-3{,}68$ & $-1{,}37$ & $[-1{,}59;\,-1{,}16]$ & $-2{,}31$ & $[-2{,}53;\,-2{,}09]$ & 62,7 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tabnote{Elaboração própria com dados da PAM/IBGE (SIDRA tabela 5457). Os valores de $\Delta s$ são calculados sobre $s_0$ e $s_1$ não arredondados; as faixas indicam os dois efeitos marginais nas duas ordens de atualização. No Painel~C, $C_O$ substitui $C_G$. No Painel~D (Metropolitanos, 2000--2024), $C_F$ e $C_G$ têm sinais opostos, tornando indefinida a razão $C_G/\Delta s$.}
+\end{table}
+
+Nos demais municípios, os dois componentes dividem o peso do ajuste. Pela média de Shapley, a soja segue como fator predominante, com 64,1\% da queda de $s$ em 2000--2024 e 57,8\% em 2017--2024, enquanto a retração absoluta de $F$ responde por 35,9\% e 42,2\%, respectivamente. No horizonte longo, a forte interação não linear entre a queda de $F$ e o avanço de $G$ alarga as faixas de sensibilidade a ponto de inverter ligeiramente o componente líder conforme a ordem de atualização, como mostram as hastes da Figura~\ref{fig:shapley} e os intervalos do Painel~A da Tabela~\ref{tab:shapley}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{outputs/figures/fig1_shapley_decomposicao.png}
+\caption{Decomposição de Shapley da variação da participação alimentar ($\Delta s$) nos municípios metropolitanos e nos demais municípios ($n = 746$). Os dois painéis usam escalas verticais distintas ($0$ a $-70$~p.p.\ na janela longa e $0$ a $-12$~p.p.\ na janela curta); as hastes verticais indicam a faixa entre as duas ordens de atualização.}
+\label{fig:shapley}
+\end{figure}
+
+Os testes dos Painéis~B, C e~D indicam que a conclusão principal resiste a definições alternativas. Ampliar a amostra para $n = 754$ (embora ainda exclua Marituba e Mojuí dos Campos) altera as parcelas em no máximo 0,5 ponto percentual, e trocar $G$ pelo denominador amplo $O$ preserva praticamente intacta a dominância do denominador nos dois grupos territoriais. Já o Painel~D evidencia o quanto o resultado misto do interior depende do arroz de fronteira, pois excluir essa cultura eleva a parcela da soja nos demais municípios de 64,1\% para 86,1\% em 2000--2024 e aproxima o interior do padrão metropolitano. Nos metropolitanos, sem o arroz, a contribuição alimentar torna-se positiva ($C_F = +4{,}31$~p.p.).
+
+Checagens adicionais atenuam o risco de distorções por choques climáticos ou por agregação espacial. Substituir anos isolados por médias trienais nas pontas (2000--02, 2016--18 e 2022--24), para diluir o El Niño de 2023/2024, mantém $C_G/\Delta s$ em 95,6\% e 83,4\% nos metropolitanos e em 64,4\% e 54,0\% no interior. O efeito denominador metropolitano tampouco nasce de misturar polos sem soja com regiões produtoras. Quando a amostra se restringe aos municípios com soja ($G > 0$, com $n = 79$ e $77$ nos metropolitanos e $n = 323$ e $326$ no interior), a retração de $F$ nos metropolitanos cai para menos de 5\% nas duas janelas e a parcela da soja sobe para 98,4\% em 2000--2024 e 96,3\% em 2017--2024. No interior sojicultor, essa parcela permanece acima de metade da queda (59,6\% e 51,9\%). Uma regressão descritiva municipal de $\Delta F_m$ sobre $\Delta G_m$ em 2000--2024 também não indica substituição generalizada, com coeficiente bivariado próximo de zero ($-0{,}03$; $R^2 = 0{,}04$) que se torna positivo e estatisticamente significativo ($+0{,}03$, erro-padrão robusto HC1 $= 0{,}01$; $R^2 = 0{,}53$) ao controlar por UF e área inicial de arroz.
+
+\subsection{Geografia da mudança agrícola, distribuição municipal e cobertura da terra}
+
+Os agregados regionais escondem forte concentração geográfica tanto na soja quanto nas culturas alimentares. Na amostra principal de 133 municípios, mais de quatro quintos da soja metropolitana em 2024 (82,7\%) concentram-se em apenas quatro regiões metropolitanas situadas no Cerrado ou em sua faixa de transição, tendo à frente o Vale do Rio Cuiabá (MT), seguido de Gurupi e Palmas (TO) e do Sudoeste Maranhense. Em contraste, as RMs de Belém, Manaus, Grande São Luís e Grande Pedreiras registram área nula de soja em 2024. Da mesma forma, o saldo líquido moderado de $F$ nos metropolitanos em 2000--2024 ($-30{,}7$ mil~ha) resulta de intensa realocação interna, na qual os ganhos de apenas 28 municípios compensaram 80\% das perdas brutas registradas em outros 105. Mais da metade dessa expansão alimentar metropolitana (51,6\%) ocorreu em um único município, Lagoa da Confusão (TO), impulsionada pelo arroz irrigado e pelo feijão, acompanhada por municípios como Porto Velho, Dueré, Bonfim e Manacapuru. No interior, o recuo do arroz pioneiro também se concentrou em poucos estados, com Mato Grosso, Maranhão e Pará respondendo juntos por 88,5\% da área perdida em 24 anos.
+
+A Figura~\ref{fig:mapa} mostra essa distribuição no nível municipal, comparando a variação absoluta da área alimentar $\Delta F_m$ ao avanço da soja mapeada no MapBiomas entre 2000 e 2024, com hachura e contorno tracejado nos municípios de predominância no Cerrado. No arco Mato Grosso--Pará--Maranhão, fortes recuos de $F$ coincidem com a maior expansão de soja. Ao mesmo tempo, o mapa registra perdas amplas de área alimentar em estados com pouca soja, como Amazonas e Acre, e polos de expansão alimentar em zonas sojicultoras, como o oeste do Tocantins e o entorno de Porto Velho.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{outputs/figures/fig2_mapa_amazonia_legal.png}
+\caption{Distribuição espacial da variação absoluta da área alimentar ($\Delta F_m$, PAM/IBGE) e do avanço da soja mapeada ($\Delta\text{Soja}_m$, MapBiomas Coleção~10.1) nos municípios da Amazônia Legal entre 2000 e 2024. A hachura e o contorno tracejado destacam os municípios com predominância no bioma Cerrado.}
+\label{fig:mapa}
+\end{figure}
+
+Cruzar o sinal de $\Delta F_m$ com a cobertura da terra do MapBiomas mostra que a perda de vegetação nativa atravessa toda a região, sem se restringir aos municípios que perderam área alimentar (Tabela~\ref{tab:mapbiomas}). Entre 2000 e 2024, os 746 municípios perderam 37,92 milhões de hectares de vegetação nativa ($-8{,}95\%$), expandiram a pastagem em 25,70 milhões de hectares e somaram 9,02 milhões de hectares adicionais de soja mapeada. Ler os percentuais junto com os volumes absolutos evita distorções de base, pois municípios em expansão alimentar exibem taxas altas de crescimento da soja por partirem de áreas iniciais muito pequenas. Em volume absoluto, os municípios em retração alimentar concentram cerca de três quartos das mudanças nas três classes (76,5\% da perda de vegetação nativa, 77,1\% do avanço de pastagem e 76,1\% da soja mapeada). Ainda assim, os municípios onde a área alimentar cresceu também perderam 8,91 milhões de hectares de vegetação nativa em 24 anos, quase metade desse total apenas entre 2017 e 2024.
+
+\begin{table}[!htbp]
+\centering
+\caption{Distribuição municipal de $\Delta F_m$ e variações proporcionais e absolutas na cobertura da terra (MapBiomas Coleção~10.1, $n = 746$)}
+\label{tab:mapbiomas}
+\vspace{0.3em}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l l r r rr rr rr@{}}
+\toprule
+ & & & $\Delta F$ & \multicolumn{2}{c}{$\Delta$ Veg.\ Nat.} & \multicolumn{2}{c}{$\Delta$ Pastagem} & \multicolumn{2}{c}{$\Delta$ Soja} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Grupo & Classe $\Delta F_m$ & $n$ & (mil ha) & (\%) & (Mha) & (\%) & (Mha) & (\%) & (Mha) \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{Painel A --- Janela longa (2000--2024)}} \\
+Metropolitanos & Retração ($\Delta F < 0$) & 105 & $-155{,}5$ & $-8{,}5$ & $-2{,}97$ & $+34{,}3$ & $+1{,}93$ & $+390{,}1$ & $+0{,}82$ \\
+ & Expansão ($\Delta F > 0$) & 28 & $+124{,}8$ & $-10{,}0$ & $-1{,}79$ & $+132{,}4$ & $+1{,}46$ & $+1.807{,}7$ & $+0{,}14$ \\
+\addlinespace[0.08em]
+ & \textit{Saldo / Total} & \textit{133} & \textit{$-30{,}7$} & \textit{$-9{,}0$} & \textit{$-4{,}76$} & \textit{$+50{,}4$} & \textit{$+3{,}39$} & \textit{$+440{,}0$} & \textit{$+0{,}96$} \\
+\addlinespace[0.25em]
+Demais & Retração ($\Delta F < 0$) & 501 & $-1.652{,}3$ & $-9{,}6$ & $-26{,}05$ & $+53{,}1$ & $+17{,}88$ & $+189{,}6$ & $+6{,}04$ \\
+ & Expansão ($\Delta F > 0$) & 112 & $+215{,}6$ & $-7{,}1$ & $-7{,}12$ & $+93{,}0$ & $+4{,}44$ & $+796{,}1$ & $+2{,}01$ \\
+\addlinespace[0.08em]
+ & \textit{Saldo / Total} & \textit{613} & \textit{$-1.436{,}7$} & \textit{$-8{,}9$} & \textit{$-33{,}16$} & \textit{$+58{,}0$} & \textit{$+22{,}32$} & \textit{$+234{,}2$} & \textit{$+8{,}05$} \\
+\addlinespace[0.45em]
+\multicolumn{10}{@{}l}{\textbf{Painel B --- Janela curta (2017--2024)}} \\
+Metropolitanos & Retração ($\Delta F < 0$) & 83 & $-81{,}9$ & $-2{,}4$ & $-0{,}87$ & $+11{,}2$ & $+0{,}65$ & $+24{,}1$ & $+0{,}14$ \\
+ & Expansão ($\Delta F > 0$) & 50 & $+57{,}1$ & $-3{,}6$ & $-0{,}44$ & $+4{,}0$ & $+0{,}14$ & $+31{,}9$ & $+0{,}11$ \\
+\addlinespace[0.08em]
+ & \textit{Saldo / Total} & \textit{133} & \textit{$-24{,}8$} & \textit{$-2{,}7$} & \textit{$-1{,}32$} & \textit{$+8{,}5$} & \textit{$+0{,}79$} & \textit{$+27{,}1$} & \textit{$+0{,}25$} \\
+\addlinespace[0.25em]
+Demais & Retração ($\Delta F < 0$) & 393 & $-496{,}4$ & $-3{,}1$ & $-6{,}25$ & $+10{,}7$ & $+3{,}77$ & $+17{,}4$ & $+1{,}23$ \\
+ & Expansão ($\Delta F > 0$) & 205 & $+176{,}2$ & $-2{,}7$ & $-3{,}97$ & $+17{,}1$ & $+2{,}99$ & $+19{,}7$ & $+0{,}51$ \\
+ & Estável ($\Delta F = 0$) & 15 & $0{,}0$ & $-5{,}2$ & $-0{,}21$ & $+9{,}9$ & $+0{,}13$ & $+89{,}6$ & $+0{,}05$ \\
+\addlinespace[0.08em]
+ & \textit{Saldo / Total} & \textit{613} & \textit{$-320{,}2$} & \textit{$-3{,}0$} & \textit{$-10{,}43$} & \textit{$+12{,}8$} & \textit{$+6{,}89$} & \textit{$+18{,}4$} & \textit{$+1{,}78$} \\
+\bottomrule
+\end{tabular*}
+\tabnote{Elaboração própria com dados da PAM/IBGE e do MapBiomas Coleção~10.1 (territórios municipais inteiros). Mha: milhões de hectares. Não houve municípios com $\Delta F_m = 0$ em 2000--2024 nem nos metropolitanos em 2017--2024.}
+\end{table}
+
+\subsection{Desagregação por bioma: Amazônia versus Cerrado}
+
+A desagregação por bioma predominante opõe os municípios do bioma Amazônia ($n = 484$) aos do Cerrado ($n = 258$), excluídos os quatro municípios do Pantanal, e revela contrastes que o agregado da Amazônia Legal encobre (Tabela~\ref{tab:biomas} e Figura~\ref{fig:biomas}). Na composição agrícola, o bioma Amazônia partiu de uma participação alimentar muito alta em 2000 ($s_0 = 84{,}8\%$) e sofreu queda acentuada conduzida pela entrada da soja, que explica 84,81\% do recuo em 24 anos e 71,0\% na janela recente. O Cerrado, com fronteira sojicultora já consolidada em 2000 ($s_0 = 23{,}5\%$), registrou recuo menor em pontos percentuais e chegou ao período 2017--2024 com peso praticamente igual entre retração alimentar e expansão da soja ($C_G/\Delta s = 50{,}4\%$). Essa diferença em $\Delta s$ é em boa parte mecânica, pois $F$ recuou em ritmo semelhante nos dois biomas ($-53{,}2\%$ na Amazônia e $-51{,}0\%$ no Cerrado), enquanto a soja já ocupava fatia expressiva do Cerrado em 2000.
+
+\begin{table}[!htbp]
+\centering
+\caption{Decomposição de Shapley e mudanças na cobertura da terra por bioma predominante (Amazônia vs.\ Cerrado, $n = 742$)}
+\label{tab:biomas}
+\vspace{0.3em}
+\footnotesize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r @{\extracolsep{\fill}\hspace{1.0em}} rr rr rr@{}}
+\toprule
+ & \multicolumn{5}{c}{Decomposição de Shapley (PAM)} & \multicolumn{6}{c}{Cobertura da terra (MapBiomas Col.\ 10.1)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-12}
+Janela & $\Delta F$ & $s_0 \to s_1$ & $C_F$ & $C_G$ & $C_G/\Delta s$ & \multicolumn{2}{c}{$\Delta$ Veg.\ Nat.} & \multicolumn{2}{c}{$\Delta$ Pastagem} & \multicolumn{2}{c}{$\Delta$ Soja} \\
+ & (\%) & (\%) & (p.p.) & (p.p.) & (\%) & (\%) & (Mha) & (\%) & (Mha) & (\%) & (Mha) \\
+\midrule
+\multicolumn{12}{@{}l}{\textbf{Bioma Amazônia} ($n = 484$: 62 metro., 422 demais)} \\
+2000--24 & $-53{,}2$ & $84{,}8 \to 11{,}0$ & $-11{,}20$ & $-62{,}55$ & 84,8 & $-7{,}9$ & $-28{,}93$ & $+70{,}6$ & $+22{,}55$ & $+1.337{,}5$ & $+4{,}79$ \\
+2017--24 & $-20{,}2$ & $21{,}3 \to 11{,}0$ & $-2{,}98$ & $-7{,}31$ & 71,0 & $-2{,}7$ & $-9{,}46$ & $+16{,}7$ & $+7{,}78$ & $+36{,}8$ & $+1{,}39$ \\
+\addlinespace[0.45em]
+\multicolumn{12}{@{}l}{\textbf{Bioma Cerrado} ($n = 258$: 68 metro., 190 demais)} \\
+2000--24 & $-51{,}0$ & $23{,}5 \to 4{,}8$ & $-7{,}48$ & $-11{,}26$ & 60,1 & $-16{,}6$ & $-8{,}92$ & $+22{,}6$ & $+2{,}80$ & $+127{,}4$ & $+4{,}20$ \\
+2017--24 & $-21{,}9$ & $7{,}6 \to 4{,}8$ & $-1{,}41$ & $-1{,}44$ & 50,4 & $-5{,}2$ & $-2{,}45$ & $-1{,}4$ & $-0{,}22$ & $+9{,}3$ & $+0{,}64$ \\
+\bottomrule
+\end{tabular*}
+\tabnote{Elaboração própria com dados da PAM/IBGE e do MapBiomas Coleção~10.1. Exclui os 4 municípios de predominância no Pantanal (0,5\% da amostra, todos em MT), cujo saldo de $+0{,}16$~Mha em vegetação nativa em 2017--2024 (associado à seca de 2024) reconcilia a diferença entre a soma desta tabela ($-11{,}91$~Mha) e o total da Tabela~\ref{tab:mapbiomas} ($-11{,}75$~Mha).}
+\end{table}
+
+Na cobertura da terra, a pressão proporcional sobre a vegetação nativa foi sistematicamente mais intensa no Cerrado do que no bioma Amazônia. Embora a Amazônia concentre a maior perda absoluta de vegetação nativa em razão de sua extensão territorial, a taxa proporcional de perda no Cerrado foi mais que o dobro em 24 anos ($-16{,}6\%$ contra $-7{,}9\%$) e quase o dobro entre 2017 e 2024 ($-5{,}2\%$ contra $-2{,}7\%$). Na janela recente, as pastagens seguiram direções opostas entre os dois biomas. Enquanto no Cerrado a área de pastagem encolheu ($-1{,}4\%$) com o avanço da soja, em sinal compatível com a conversão de pastagens e formações savânicas em lavouras, no bioma Amazônia a pastagem seguiu em forte expansão ($+16{,}7\%$, ou $+7{,}78$~Mha) em paralelo à soja mapeada.
+
+Dividir a série nos três subperíodos em torno dos marcos de 2008 e 2017 (2000--2008, 2008--2017 e 2017--2024, com o Código Florestal de 2012 no intervalo) reforça esse contraste (Figura~\ref{fig:biomas}). No bioma Amazônia, a perda proporcional de vegetação nativa caiu de $-4{,}0\%$ antes de 2008 para $-1{,}4\%$ em 2008--2017, acompanhada de forte desaceleração das pastagens, mesmo com a expansão absoluta da soja mapeada dobrando no pós-2008. Em 2017--2024, no contexto de afrouxamento da fiscalização federal em 2019--2022 e alta dos preços das commodities após 2020, o desmatamento amazônico reacelerou para $-2{,}7\%$ e a pecuária voltou a expandir-se rapidamente. No Cerrado, ao contrário, não houve alívio comparável, pois a conversão manteve ritmo elevado nos três cortes, acima de 5\% em cada subperíodo, e atingiu quatro vezes a taxa amazônica entre 2008 e 2017 ($-5{,}6\%$ contra $-1{,}4\%$).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{outputs/figures/fig3_biomas_cobertura.png}
+\caption{Mudanças na cobertura da terra (MapBiomas Coleção~10.1) por bioma predominante na Amazônia Legal nos três subperíodos institucionais (2000--2008, 2008--2017 e 2017--2024). Os Painéis~A e~B medem variação proporcional (\%) com o volume em milhões de hectares entre parênteses, e o Painel~C mede a expansão absoluta da soja mapeada (Mha).}
+\label{fig:biomas}
+\end{figure}
+
+\section{Discussão e considerações finais}
+
+A queda na participação alimentar na Amazônia Legal entre 2000 e 2024 resultou sobretudo da expansão da soja fora das áreas da cesta alimentar selecionada, e não de uma substituição generalizada desses cultivos. Nas regiões metropolitanas, onde a soja responde por 96,7\% do recuo de $s$ em 24 anos, a compressão decorre essencialmente do efeito denominador. Esse avanço da soja concentra-se em quatro regiões de fronteira no Cerrado, enquanto polos como Belém e Manaus seguem sem área plantada da cultura em 2024, refletindo a heterogeneidade espacial documentada por Igliori (2008). No interior, a perda absoluta de área alimentar deveu-se quase integralmente ao encerramento do ciclo do arroz pioneiro de sequeiro, sem o qual o efeito denominador também predomina. Embora ganhos de produtividade tenham sustentado a produção física em toneladas no horizonte longo, entre 2017 e 2024 eles já não compensaram a queda efetiva na oferta metropolitana de mandioca.
+
+No uso da terra, o avanço muito maior da soja e das pastagens frente à perda líquida de $F$ sugere um ajuste concentrado nas margens extensiva e intensiva da segunda safra, mas com dinâmicas distintas entre biomas em 2017--2024. No bioma Amazônia, a Moratória da Soja, a Resolução CMN~3.545/2008 e a Reserva Legal mais restritiva alinham-se ao direcionamento do grão para pastagens consolidadas (Nepstad et al.\ 2014; Gibbs et al.\ 2015). Ainda assim, a expansão pecuária paralela e a perda absoluta de vegetação nativa permanecem compatíveis com pressão indireta sobre a floresta (Arima et al.\ 2011; Richards et al.\ 2014). No Cerrado da Amazônia Legal, fora daqueles pactos e sob menor exigência de Reserva Legal, a taxa proporcional de conversão manteve-se quase duas vezes maior. Como a evidência é descritiva e baseada em agregados municipais, sem rastrear transições pixel a pixel, esses padrões também refletem diferenças agroecológicas, de infraestrutura, de preço da terra e de estoque prévio de vegetação, sem isolar causalmente o efeito das normas. Para superar essa limitação, cruzar transições pixel a pixel do MapBiomas com os polígonos oficiais de bioma e registros fundiários permitiria separar a substituição direta do deslocamento indireto e testar formalmente o efeito causal da assimetria regulatória pós-2006.
+
+Esses resultados alteram tanto o diagnóstico sobre sistemas alimentares quanto o desenho de políticas ambientais. Medir o abastecimento regional apenas por participações de área confunde compressão aritmética com perda de oferta e exige acompanhar a produção física em toneladas, os saldos municipais e culturas em expansão fora da cesta original, como o açaí. Na perspectiva da economia ambiental, sob direitos de propriedade incompletos e externalidades não precificadas (Igliori 2006; Kolstad 2011), restrições limitadas a um bioma ou a uma cadeia deslocam a pressão para frentes menos reguladas. Responder a esse deslocamento requer estender fiscalização, regularização fundiária e rastreabilidade pecuária ao Cerrado, combinadas a instrumentos econômicos como a Cota de Reserva Ambiental e pagamentos por serviços ambientais.
+
+Em síntese, a evidência descritiva de 2000 a 2024 mostra que a queda na participação alimentar da Amazônia Legal reflete sobretudo a expansão da soja fora da cesta selecionada e, no interior, o declínio do arroz pioneiro, e não um colapso generalizado da produção de alimentos. Ainda assim, a perda recente na oferta física de mandioca nas regiões metropolitanas e a conversão proporcionalmente mais rápida no Cerrado sinalizam dois pontos concretos de atenção. Separar compressão aritmética de perda real de oferta e reconhecer o deslocamento da pressão ambiental para o Cerrado e para a pecuária amazônica oferecem uma base mais precisa para orientar políticas de abastecimento e conservação na região.
+
+\section*{Referências}
+\addcontentsline{toc}{section}{Referências}
+
+\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}\setlength{\itemsep}{0.45em}\setlength{\parsep}{0pt}}
+\sloppy
+
+\item Arima, E.\ Y., Richards, P., Walker, R.\ e Caldas, M.\ M.\ (2011). Statistical confirmation of indirect land use change in the Brazilian Amazon. \textit{Environmental Research Letters}, 6(2):024010.
+
+\item Banco Central do Brasil (2008). Resolução n.\textsuperscript{o} 3.545, de 29 de fevereiro de 2008. Conselho Monetário Nacional. Disponível em: \url{https://www.bcb.gov.br/pre/normativos/res/2008/pdf/res_3545_v1_O.pdf}. Acesso em: 2 out.\ 2026.
+
+\item Baumol, W.\ J.\ e Oates, W.\ E.\ (1988). \textit{The Theory of Environmental Policy}. 2.\ ed.\ Cambridge University Press, Cambridge.
+
+\item Brancalion, P.\ H.\ S., Garcia, L.\ C., Loyola, R., Rodrigues, R.\ R., Pillar, V.\ D.\ e Lewinsohn, T.\ M.\ (2016). A critical analysis of the Native Vegetation Protection Law of Brazil (2012): updates and ongoing initiatives. \textit{Natureza \& Conservação}, 14:1--15.
+
+\item Gibbs, H.\ K., Rausch, L., Munger, J., Schelly, I., Morton, D.\ C., Noojipady, P., Soares-Filho, B., Barreto, P., Micol, L.\ e Walker, N.\ F.\ (2015). Brazil's Soy Moratorium: Supply-chain governance is needed to avoid deforestation. \textit{Science}, 347(6220):377--378.
+
+\item Igliori, D.\ C.\ (2006). Economia espacial do desenvolvimento e da conservação ambiental: uma análise sobre o uso da terra na Amazônia. \textit{Ciência e Cultura}, 58(1):29--33.
+
+\item Igliori, D.\ C.\ (2008). Deforestation, growth and agglomeration effects: Evidence from agriculture in the Brazilian Amazon. \textit{Environmental Economy and Policy Research Discussion Paper} 28.2008, Department of Land Economy, University of Cambridge.
+
+\item Instituto Brasileiro de Geografia e Estatística (2022). Municípios da Amazônia Legal 2022. Lista territorial oficial. Disponível em: \url{https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/amazonia_legal/2022/Municipios_da_Amazonia_Legal_2022.ods}. Acesso em: 2 out.\ 2026.
+
+\item Instituto Brasileiro de Geografia e Estatística (2026). Produção agrícola municipal: tabela 5457 -- área plantada, quantidade produzida e valor da produção das lavouras temporárias e permanentes, 2000--2024. Sistema IBGE de Recuperação Automática (SIDRA). Disponível em: \url{https://sidra.ibge.gov.br/tabela/5457}. Acesso em: 2 out.\ 2026.
+
+\item Instituto Escolhas (2026). \textit{Muita soja e pouca mandioca: a alimentação nas regiões metropolitanas da Amazônia Legal}. Relatório técnico, Instituto Escolhas, São Paulo. Publicado em out.\ 2026. Disponível em: \url{https://escolhas.org/publicacao/muita-soja-e-pouca-mandioca-a-alimentacao-nas-regioes-metropolitanas-da-amazonia-legal/}. Acesso em: 2 dez.\ 2026.
+
+\item Kolstad, C.\ D.\ (2011). \textit{Environmental Economics}. 2.\ ed.\ Oxford University Press, New York.
+
+\item Nepstad, D., McGrath, D., Stickler, C., Alencar, A., Azevedo, A., Swette, B., Bezerra, T., DiGiano, M., Shimada, J., Seroa da Motta, R., Armijo, E., Castello, L., Brando, P., Hansen, M.\ C., McGrath-Horn, M., Carvalho, O.\ e Hess, L.\ (2014). Slowing Amazon deforestation through public policy and interventions in beef and soy supply chains. \textit{Science}, 344(6188):1118--1123.
+
+\item Projeto MapBiomas (2026). Estatísticas de cobertura e uso da terra por município, estado e bioma: Coleção 10.1, 1985--2024. Versão 10.1, publicada em 19 fev.\ 2026. Disponível em: \url{https://doi.org/10.58053/MapBiomas/SJZOLT}. Acesso em: 2 out.\ 2026.
+
+\item Richards, P.\ D., Walker, R.\ T.\ e Arima, E.\ Y.\ (2014). Spatially complex land change: The indirect effect of Brazil's agricultural sector on land use in Amazonia. \textit{Global Environmental Change}, 29:1--9.
+
+\item Shorrocks, A.\ F.\ (2013). Decomposition procedures for distributional analysis: a unified framework based on the Shapley value. \textit{The Journal of Economic Inequality}, 11(1):99--126.
+
+\end{list}
+
+\section*{Reprodutibilidade}
+\addcontentsline{toc}{section}{Reprodutibilidade}
+
+\begin{sloppypar}
+Todos os arquivos do projeto, incluindo bases brutas (\texttt{data/raw/}), dados tratados (\texttt{data/processed/}), scripts em Python (\texttt{src/}), tabelas e gráficos (\texttt{outputs/}), dependências (\texttt{pyproject.toml}, \texttt{uv.lock}) e código-fonte LaTeX (\texttt{entrega\_final.tex}), estão disponíveis no repositório público \url{https://github.com/rafaelt0/amazonia-composicao-agricola}. Para reproduzir o pipeline completo, basta instalar o ambiente com \texttt{uv sync -{}-frozen} e executar \texttt{uv run python src/run\_all.py}; instruções detalhadas para execução \textit{offline} constam no \texttt{README.md}.
+\end{sloppypar}
+
+\section*{Uso de inteligência artificial}
+\addcontentsline{toc}{section}{Uso de inteligência artificial}
+
+A inteligência artificial apoiou a elaboração e a revisão de scripts para extração, tratamento e cruzamento dos dados, o cálculo das decomposições e estatísticas, a geração de tabelas, gráficos e mapas e a localização de documentos das fontes consultadas. Na escrita, auxiliou na organização, na clareza e na correção gramatical do texto. Todos os números, scripts e interpretações gerados com apoio da IA foram conferidos com as bases oficiais e com a documentação disponível, limitando-se seu uso a esse suporte técnico e editorial.
+
+\end{document}
